@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Goode Goode Studios — Workshop, Party Kits &amp; Merch Strategy Hub</title>
+  <title>Goode Goode Studios — Monetization &amp; Phased Roadmap Hub</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     .fade-in { animation: fadeIn 0.22s ease-out; }
@@ -13,264 +13,360 @@
     }
     .nav-scroll::-webkit-scrollbar { height: 4px; }
     .nav-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
-    /* Comfortable presentation typography */
+    /* Comfortable executive typography */
     body { font-size: 16px; }
-    main p, main li, main td, main th, article p, article div.space-y-1 > div {
+    main p, main li, main td, main th {
       font-size: 0.95rem !important;
-      line-height: 1.6 !important;
+      line-height: 1.62 !important;
     }
     main h2 { font-size: 1.35rem !important; }
+    details summary::-webkit-details-marker { display: none; }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
   <div class="min-h-screen flex flex-col">
 
-    <!-- Unified Top Navigation Bar -->
+    <!-- Sticky Executive Header -->
     <header class="sticky top-0 z-30 bg-[var(--card)]/95 backdrop-blur border-b border-[var(--border)] px-4 sm:px-6 py-3">
       <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-3 min-w-0">
-          <button onclick="openView('hub')" class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-sm shrink-0 cursor-pointer hover:opacity-90 transition">
+          <button onclick="openView('verdict')" class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-sm shrink-0 cursor-pointer hover:opacity-90 transition">
             GG
           </button>
           <div class="min-w-0">
-            <div class="text-sm font-bold tracking-tight truncate">Goode Goode Studios · Revenue &amp; Workshop Strategy</div>
-            <div class="text-xs text-[var(--muted-foreground)] truncate">Cyprus Studio · B2B Institutional Kits · Direct China Merch</div>
+            <div class="text-sm font-bold tracking-tight truncate">Goode Goode Studios · Co-Founder Monetization Hub</div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate">Internal Alignment · Eddie (Technical Director) &amp; Kimberly (CEO)</div>
           </div>
         </div>
 
         <nav class="nav-scroll flex items-center gap-1.5 overflow-x-auto text-xs">
-          <button id="tab-hub" onclick="openView('hub')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-slate-900 text-white border-slate-900">
-            Portfolio Hub
+          <button id="tab-verdict" onclick="openView('verdict')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-slate-900 text-white border-slate-900">
+            1. Executive Verdict
           </button>
-          <button id="tab-mandala" onclick="openView('mandala')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
-            Make a Mandala
+          <button id="tab-track1" onclick="openView('track1')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
+            2. Track 1: Digital MVP (Q1)
           </button>
-          <button id="tab-cloud9" onclick="openView('cloud9')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
-            Cloud 9 Quick Draw
+          <button id="tab-track2" onclick="openView('track2')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
+            3. Track 2: B2B Box &amp; Merch (Q2/Q3)
           </button>
-          <button id="tab-backpack" onclick="openView('backpack')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
-            Backpack Adventure
-          </button>
-          <button id="tab-workshopbox" onclick="openView('workshopbox')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
-            B2B Workshop-in-a-Box
+          <button id="tab-plan" onclick="openView('plan')" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]">
+            4. 14-Day Decisions
           </button>
         </nav>
       </div>
     </header>
 
-    <!-- HUB VIEW -->
-    <main id="view-hub" class="fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- ====================================================================== -->
+    <!-- TAB 1: EXECUTIVE VERDICT & HONEST PUSHBACK                              -->
+    <!-- ====================================================================== -->
+    <main id="view-verdict" class="fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
 
-      <!-- Executive Banner -->
-      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-3 shadow-sm">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 text-xs font-semibold">
-          PORTFOLIO VERDICT · LEAD WITH CYPRUS STUDIO &amp; B2B · ADD CHINA-SOURCED MERCH
+      <!-- Core Strategic Shift Banner -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-4 shadow-sm">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-400 text-xs font-semibold">
+          CORE STRATEGIC SHIFT · SEPARATE JAN/Q1 DIGITAL VALIDATION FROM Q2/Q3 PHYSICAL SCALE
         </div>
         <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
-          3-Game Digital Workshop, Party Kit &amp; Merch Strategy
+          Two Distinct Tracks — Zero Conflicting Timelines
         </h1>
-        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl leading-relaxed">
-          Select any game below to open its full 9-slide interactive presentation (architecture, honest B2C pushback, live revenue simulator, China direct-sourcing merch, and phased roadmap). Across all three games, the winning pattern is clear: <strong>validate in-person at the Cyprus studio first</strong>, focus sales on <strong>higher-ticket B2B institutions</strong> ($150–$400/pack), and treat $24 B2C home birthday kits strictly as a zero-ad organic add-on.
+        <p class="text-[var(--muted-foreground)] max-w-4xl">
+          Manufacturing custom plush, bucket hats, and merch in China before January is logistically impossible due to factory lead times, Chinese New Year shutdowns, and EU customs/CE clearance. Instead of mixing both goals, we split execution into <strong>two clean, sequential tracks</strong>:
         </p>
-      </section>
 
-      <!-- 3 Game Cards -->
-      <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+          <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border-2 border-sky-500/60 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-extrabold text-base">Track 1 · Kimberly's Vision (Jan / Q1)</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500 text-white">$0 Inventory</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              <strong>Zero-Inventory Digital Party &amp; Workshop MVP.</strong> Validate real parent &amp; school demand in-person at Kimberly's Cyprus studio (using local print-on-demand sheets) + passive digital kits on goodegoode.com. Zero China freight, zero inventory risk.
+            </p>
+            <button onclick="openView('track1')" class="mt-1 px-3 py-1.5 rounded-lg bg-sky-500 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+              Explore Track 1 (Digital MVP) →
+            </button>
+          </div>
 
-        <!-- Card 1: Make a Mandala -->
-        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
-          <div class="bg-[var(--background)] border-b border-[var(--border)]">
-            <img src="./hero_nature_mandala_party_1798515497846.jpg" alt="Make a Mandala Workshop Kits" class="w-full aspect-[16/9] object-cover" />
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <h2 class="text-lg font-extrabold">Make a Mandala</h2>
-                <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">65 3D Assets</span>
-              </div>
-              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-                Outdoor nature treasure hunt → AI matches photos to our 65 existing 3D assets (no custom 3D) → pre-populated Roblox backpacks + our existing SVG coloring page exporter.
-              </p>
-              <div class="pt-1 space-y-1 text-xs">
-                <div><strong>Best Buyers:</strong> Botanical gardens, eco-schools, Cyprus studio</div>
-                <div><strong>MVP Effort:</strong> 1–2d Cyprus pilot / 2w B2B portal</div>
-                <div><strong>China Merch:</strong> 3D PVC plant charms + woodland pet plush</div>
-              </div>
+          <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border-2 border-emerald-600/60 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-extrabold text-base">Track 2 · Eddie's Scale Plan (Q2 / Q3)</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-600 text-white">Post-CNY Scale</span>
             </div>
-            <div class="flex items-center gap-2 pt-2">
-              <button onclick="openView('mandala')" class="flex-1 px-3 py-2 rounded-xl bg-amber-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
-                Open Presentation →
-              </button>
-              <a href="./make_a_mandala_party_kits_presentation.html" target="_blank" class="px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition" title="Open in new tab">
-                ↗
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 2: Cloud 9 Quick Draw -->
-        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
-          <div class="bg-[var(--background)] border-b border-[var(--border)]">
-            <img src="./cloud9_web_flow_1798518674548.jpg" alt="Cloud 9 Quick Draw QR Web App" class="w-full aspect-[16/9] object-contain" />
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <h2 class="text-lg font-extrabold">Cloud 9 Quick Draw</h2>
-                <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-600 dark:text-sky-400">QR Web App</span>
-              </div>
-              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-                Skip Roblox completely (avoids image moderation delays, <code>IsContentSharingAllowed</code> blocks, and ToS-violating shared accounts). Build a Jackbox-style QR browser app.
-              </p>
-              <div class="pt-1 space-y-1 text-xs">
-                <div><strong>Best Buyers:</strong> Galleries, museums, schools, <strong>corporate teams</strong></div>
-                <div><strong>MVP Effort:</strong> 0d dry run / 2–3w standalone web MVP</div>
-                <div><strong>China Merch:</strong> Fuzzy plush clouds + framed doodle prints</div>
-              </div>
-            </div>
-            <div class="flex items-center gap-2 pt-2">
-              <button onclick="openView('cloud9')" class="flex-1 px-3 py-2 rounded-xl bg-sky-500 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
-                Open Presentation →
-              </button>
-              <a href="./cloud9_party_kits_presentation.html" target="_blank" class="px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition" title="Open in new tab">
-                ↗
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 3: Backpack Adventure -->
-        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
-          <div class="bg-[var(--background)] border-b border-[var(--border)]">
-            <img src="./backpack_merch_1798518842037.jpg" alt="Backpack Adventure Patches and Plush Merch" class="w-full aspect-[16/9] object-contain" />
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <h2 class="text-lg font-extrabold">Backpack Adventure</h2>
-                <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-600 dark:text-amber-400">Fastest Launch</span>
-              </div>
-              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-                Leverage 30 existing wildlife species &amp; 8 habitats for printed Field Journals + Roblox <code>ExplorerCode</code> + real embroidered habitat patches ($0.35–$0.80 from China).
-              </p>
-              <div class="pt-1 space-y-1 text-xs">
-                <div><strong>Best Buyers:</strong> Zoos, parks, nature centers, summer camps &amp; scouts</div>
-                <div><strong>MVP Effort:</strong> <strong>1–2 days total</strong> ($0/mo hosting)</div>
-                <div><strong>China Merch:</strong> Embroidered habitat patches + frog/owl plush</div>
-              </div>
-            </div>
-            <div class="flex items-center gap-2 pt-2">
-              <button onclick="openView('backpack')" class="flex-1 px-3 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
-                Open Presentation →
-              </button>
-              <a href="./backpack_adventure_party_kits_presentation.html" target="_blank" class="px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition" title="Open in new tab">
-                ↗
-              </a>
-            </div>
-          </div>
-        </article>
-
-      </section>
-
-      <!-- Quick Executive Comparison Table -->
-      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 class="text-lg font-extrabold">Side-by-Side Executive Comparison</h2>
-            <p class="text-xs text-[var(--muted-foreground)]">Recommended sequencing: Backpack Adventure (fastest pilot) → Make a Mandala (Cyprus + Gardens) → Cloud 9 (Standalone QR Web).</p>
+            <p class="text-[var(--muted-foreground)]">
+              <strong>High-Ticket B2B "Workshop-in-a-Box" &amp; China Merch.</strong> Once Track 1 proves the workshop loop in Cyprus, unlock $290–$750 institutional boxes (25 kids/carton) sourced directly by Eddie in China — funded via 50% upfront B2B deposits.
+            </p>
+            <button onclick="openView('track2')" class="mt-1 px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+              Explore Track 2 (B2B Boxes &amp; Merch) →
+            </button>
           </div>
         </div>
+      </section>
 
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs">
-            <thead>
-              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
-                <th class="py-2.5 pr-3 font-semibold">Game</th>
-                <th class="py-2.5 px-3 font-semibold">Recommended Tech</th>
-                <th class="py-2.5 px-3 font-semibold">Roblox Policy Risk</th>
-                <th class="py-2.5 px-3 font-semibold">Target B2B Price</th>
-                <th class="py-2.5 pl-3 font-semibold">Best First Pilot</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-[var(--border)]">
-              <tr>
-                <td class="py-3 pr-3 font-bold">Make a Mandala</td>
-                <td class="py-3 px-3">Roblox + AI Match to 65 Assets + Own SVG</td>
-                <td class="py-3 px-3 text-emerald-600 dark:text-emerald-400 font-semibold">Low (no user images in Roblox)</td>
-                <td class="py-3 px-3 font-mono">$149–$299 / org</td>
-                <td class="py-3 pl-3">2 Cyprus workshops (1–2d admin helper)</td>
-              </tr>
-              <tr>
-                <td class="py-3 pr-3 font-bold">Cloud 9 Quick Draw</td>
-                <td class="py-3 px-3"><strong>Standalone QR Browser App</strong></td>
-                <td class="py-3 px-3 text-emerald-600 dark:text-emerald-400 font-semibold">Zero (off Roblox entirely)</td>
-                <td class="py-3 px-3 font-mono">$199–$400 / event</td>
-                <td class="py-3 pl-3">Cyprus gallery night + museum pitch</td>
-              </tr>
-              <tr>
-                <td class="py-3 pr-3 font-bold">Backpack Adventure</td>
-                <td class="py-3 px-3">Roblox <code>ExplorerCode</code> + Printed Field Guide</td>
-                <td class="py-3 px-3 text-emerald-600 dark:text-emerald-400 font-semibold">Zero (no UGC sharing)</td>
-                <td class="py-3 px-3 font-mono">$249–$349 (w/ 30 patches)</td>
-                <td class="py-3 pl-3">$120 China patch sample + Cyprus walk</td>
-              </tr>
-            </tbody>
-          </table>
+      <!-- Honest Engineering & Market Pushback -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Direct Answers to Kimberly's Brief</span>
+          <h2 class="font-extrabold mt-0.5">Honest Engineering &amp; Product-Market Fit Pushback</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-base">1. B2C $24 Home Kits vs. B2B / Hosted</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-500/15 text-red-600 dark:text-red-400">Pushback on B2C-First</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              Parents rarely pay $24+ for a digital-only party game requiring Roblox login setup for 8–10 kids, and paid ads don't pencil on a one-off purchase. By contrast, schools, camps, museums, and hosted Cyprus studio sessions (€30–€35/kid) happily pay for turnkey <em>"Screen Time to Green Time"</em> programming. Keep B2C digital kits as an unadvertised passive download.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-base">2. Cloud 9: Roblox vs. Standalone Web</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-600 dark:text-sky-400">Build QR Web App (Skip Roblox)</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              Roblox blocks user-uploaded cloud photos behind unpredictable moderation delays (15m–24h), enforces strict under-16 sharing restrictions (<code>IsContentSharingAllowed</code>), and shared/recycled party accounts violate Roblox ToS. A Jackbox-style QR web app requires zero accounts, works on any venue tablet/phone, and takes ~2–3 weeks for a clean MVP.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-base">3. Make a Mandala: Match vs. Custom 3D</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-400">Match 65 Existing Assets Only</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              Auto-generating clean 3D stamps from user photos on the fly is technically unstable, expensive, and triggers Roblox moderation delays. Matching outdoor finds to our <strong>65 existing botanical/nature assets</strong> and pre-populating backpacks via a private <code>ReserveServer</code> code is fast, reliable, and reuses our existing Vercel SVG coloring-page exporter (no ColorBliss fee needed).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-base">4. Backpack Adventure: Fastest Pilot</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">Launch in 1–2 Days</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              Already has <strong>30 wildlife species with educational Fun Facts</strong> and <strong>8 habitats</strong>. Pairing a printable Field Journal with a private <code>ExplorerCode</code> requires zero user image uploads, zero moderation risk, and $0/mo backend hosting.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Individual Game Deep-Dive Links -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Deep-Dive Presentations (9 Slides Each)</span>
+          <h2 class="font-extrabold mt-0.5">Open Individual Game Feasibility Decks</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col justify-between gap-3">
+            <div>
+              <div class="font-bold text-base">Make a Mandala</div>
+              <p class="text-[var(--muted-foreground)] mt-1">65 existing 3D assets, AI matching vs. custom 3D, Co-Play &amp; own SVG coloring export.</p>
+            </div>
+            <button onclick="openDeck('mandala')" class="w-full px-3 py-2 rounded-lg bg-amber-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">Open 9-Slide Deck →</button>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col justify-between gap-3">
+            <div>
+              <div class="font-bold text-base">Cloud 9 Quick Draw</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Roblox vs. Standalone QR Web App, COPPA/ToS analysis &amp; corporate/museum fit.</p>
+            </div>
+            <button onclick="openDeck('cloud9')" class="w-full px-3 py-2 rounded-lg bg-sky-500 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">Open 9-Slide Deck →</button>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col justify-between gap-3">
+            <div>
+              <div class="font-bold text-base">Backpack Adventure</div>
+              <p class="text-[var(--muted-foreground)] mt-1">30 species &amp; 8 habitats, 1–2 day ExplorerCode MVP &amp; park/camp/scout pitch.</p>
+            </div>
+            <button onclick="openDeck('backpack')" class="w-full px-3 py-2 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">Open 9-Slide Deck →</button>
+          </div>
         </div>
       </section>
     </main>
 
-    <!-- B2B WORKSHOP-IN-A-BOX VIEW -->
-    <main id="view-workshopbox" class="hidden fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- ====================================================================== -->
+    <!-- TAB 2: TRACK 1 — DIGITAL MVP (JAN / Q1 — ZERO INVENTORY)                -->
+    <!-- ====================================================================== -->
+    <main id="view-track1" class="hidden fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
 
-      <!-- Banner -->
-      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-4 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
-            TURNKEY B2B PRODUCT · SHIPPED DIRECT FROM CHINA TO SCHOOLS, MUSEUMS &amp; CAMPS
-          </div>
-          <button onclick="openView('hub')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-semibold hover:opacity-85 transition cursor-pointer">
-            ← Back to Portfolio Hub
-          </button>
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-3 shadow-sm">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 text-sky-600 dark:text-sky-400 text-xs font-semibold">
+          TRACK 1 · JANUARY / Q1 LAUNCH · $0 PHYSICAL INVENTORY · ZERO CHINA SHIPPING
         </div>
         <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
-          Goode Goode "Workshop-in-a-Box" (25-Kid Turnkey Kit)
+          Kimberly's Digital Party &amp; Workshop MVP
         </h1>
-        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl leading-relaxed">
-          Schools, museums, botanical gardens, and summer camps hate coordinating multiple vendors. Instead of selling a $24 PDF, we ship <strong>one consolidated carton directly from China</strong> containing 25 pre-packed tote kits + our private digital session code + a minute-by-minute 90-minute facilitator guide. Institutions pay <strong>50% upfront</strong> — zero dead inventory and zero 1-by-1 shipping.
+        <p class="text-[var(--muted-foreground)] max-w-4xl">
+          <strong>Goal:</strong> Validate demand in-person at Kimberly's Cyprus studio (using local print-on-demand sheets &amp; certificates) and via passive digital downloads — with zero manufacturing overhead before committing engineering time to full automation.
+        </p>
+      </section>
+
+      <!-- 3-Game Phased Pilot Sequence -->
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Pilot 1: Backpack Adventure -->
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">Pilot #1 · Week 1</span>
+                <span class="font-mono text-xs font-bold">$0/mo cost</span>
+              </div>
+              <h2 class="font-extrabold">Backpack Adventure</h2>
+              <p class="text-[var(--muted-foreground)]">
+                <strong>Tech Stack:</strong> Existing Roblox game + <code>TeleportService:ReserveServer</code> + Printable PDF Field Journal (30 species &amp; 8 habitats).
+              </p>
+              <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1">
+                <div><strong>MVP Effort:</strong> 1–2 days</div>
+                <div class="text-[var(--muted-foreground)]"><strong>Limitation:</strong> Requires venue tablets pre-logged into Roblox or parent-approved student accounts.</div>
+              </div>
+            </div>
+            <button onclick="openDeck('backpack')" class="w-full px-3 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+              View Backpack Adventure Full Deck →
+            </button>
+          </div>
+        </article>
+
+        <!-- Pilot 2: Make a Mandala -->
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-400">Pilot #2 · Week 2</span>
+                <span class="font-mono text-xs font-bold">&lt;$10/mo cost</span>
+              </div>
+              <h2 class="font-extrabold">Make a Mandala</h2>
+              <p class="text-[var(--muted-foreground)]">
+                <strong>Tech Stack:</strong> Private Roblox <code>ReserveServer</code> + Host Web Portal (manual asset-picker for Cyprus pilot → Vision AI batch match in Week 3) + existing Vercel SVG Coloring Page Exporter.
+              </p>
+              <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1">
+                <div><strong>MVP Effort:</strong> 2 days (manual Cyprus picker) / 2 weeks (automated Vision AI portal)</div>
+                <div class="text-[var(--muted-foreground)]"><strong>Limitation:</strong> Maps finds to our 65 existing assets (no custom 3D mesh generation). No ColorBliss dependency needed.</div>
+              </div>
+            </div>
+            <button onclick="openDeck('mandala')" class="w-full px-3 py-2 rounded-xl bg-amber-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+              View Make a Mandala Full Deck →
+            </button>
+          </div>
+        </article>
+
+        <!-- Pilot 3: Cloud 9 Quick Draw -->
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm flex flex-col">
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-600 dark:text-sky-400">Pilot #3 · Weeks 3–4</span>
+                <span class="font-mono text-xs font-bold">~$15–$25/mo</span>
+              </div>
+              <h2 class="font-extrabold">Cloud 9 Quick Draw</h2>
+              <p class="text-[var(--muted-foreground)]">
+                <strong>Tech Stack:</strong> Standalone QR Browser Web App (Next.js + HTML5 Canvas + WebSockets — zero Roblox dependency, zero accounts, instant photo backgrounds &amp; printable PDF export).
+              </p>
+              <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1">
+                <div><strong>MVP Effort:</strong> 0 days (tablet dry run) / 2–3 weeks (standalone QR web MVP)</div>
+                <div class="text-[var(--muted-foreground)]"><strong>Limitation:</strong> Needs 2–3 weeks of focused web dev, so it launches right after Backpack &amp; Mandala Cyprus pilots.</div>
+              </div>
+            </div>
+            <button onclick="openDeck('cloud9')" class="w-full px-3 py-2 rounded-xl bg-sky-500 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+              View Cloud 9 Full Deck →
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Track 1 Pricing & Revenue -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Track 1 Pricing · Zero Inventory</span>
+          <h2 class="font-extrabold mt-0.5">January / Q1 Digital &amp; Local Studio Packages</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-base">Self-Hosted Digital Party Kit (Global B2C)</span>
+              <span class="font-mono font-extrabold text-lg">$24 – $39</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              Unadvertised passive digital download on goodegoode.com (zero paid ad spend). Includes private room code, printable invitations, outdoor scavenger hunt guide, SVG coloring/art export, and printable awards.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-[var(--background)] border-2 border-emerald-600 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-base">Cyprus Studio Hosted Workshop (Kimberly)</span>
+              <span class="font-mono font-extrabold text-lg text-emerald-600 dark:text-emerald-400">€30 – €35 / child</span>
+            </div>
+            <p class="text-[var(--muted-foreground)]">
+              <strong>15–20 kids = €450–€700 per afternoon.</strong> Uses local print-on-demand field sheets &amp; certificates in Cyprus — zero China shipping required for January validation, and generates real marketing video &amp; parent testimonials.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================== -->
+    <!-- TAB 3: TRACK 2 — B2B WORKSHOP-IN-A-BOX & CHINA MERCH (Q2 / Q3)          -->
+    <!-- ====================================================================== -->
+    <main id="view-track2" class="hidden fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+      <!-- Banner + Timeline Realism + Shared Architecture Rule -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-4 shadow-sm">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
+          TRACK 2 · Q2 / Q3 SCALE (POST-CHINESE NEW YEAR) · HIGH-TICKET B2B TURNKEY CARTONS
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+          B2B "Workshop-in-a-Box" &amp; Direct China Merch
+        </h1>
+        <p class="text-[var(--muted-foreground)] max-w-4xl">
+          Once Track 1 proves pedagogical flow and demand in Cyprus, we unlock high-ticket institutional sales (<strong>$290–$750 per 25-kid box</strong>) by shipping pre-packed merch cartons directly from China to schools, museums, botanical gardens, and summer camps — funded by <strong>50% upfront deposits</strong>.
         </p>
 
-        <!-- 3 Merch Lookbook Preview Strip (Click to Zoom) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/35">
+            <div class="font-bold text-sm text-amber-700 dark:text-amber-400">Timeline &amp; Customs Realism (Post-CNY)</div>
+            <p class="text-[var(--muted-foreground)] mt-1">
+              Target <strong>Q2 launch</strong>. Requires <strong>4–5 weeks</strong> for China sampling, production, and EU/US freight + customs clearance. <strong>CE / EN71 marking</strong> is required for plush/textiles sold in the EU (and CPSIA in the US). COGS figures below exclude local import VAT/duties.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-sky-500/10 border border-sky-500/35">
+            <div class="font-bold text-sm text-sky-700 dark:text-sky-400">Shared Architecture Rule (Zero Duplicate Maintenance)</div>
+            <p class="text-[var(--muted-foreground)] mt-1">
+              All 3 games run on <strong>one unified Host Web Portal</strong> (shared timer, private room codes, SVG/PDF printable export, and COPPA/GDPR 24–72h photo auto-purge) so we maintain a single codebase across Make a Mandala, Cloud 9, and Backpack Adventure.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Merch Lookbooks (Click to Zoom) -->
         <div class="space-y-2 pt-1">
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
             <div onclick="openLightbox('./mandala_merch_collection_1798521407739.jpg', 'Autumn · Make a Mandala — Full Premium Collection Showcase')" class="group relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--background)] cursor-zoom-in">
               <img src="./mandala_merch_collection_1798521407739.jpg" alt="Make a Mandala Workshop Box Merch" class="w-full h-auto object-contain transition duration-200 group-hover:scale-[1.02]" />
-              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold opacity-90 group-hover:opacity-100">🔍 Zoom</span>
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold">🔍 Zoom</span>
               <div class="px-3 py-2 text-xs font-bold text-center border-t border-[var(--border)]">Autumn · Make a Mandala Box</div>
             </div>
             <div onclick="openLightbox('./cloud9_merch_collection_1798521407373.jpg', 'Spring · Cloud 9 Quick Draw — Full Premium Collection Showcase')" class="group relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--background)] cursor-zoom-in">
               <img src="./cloud9_merch_collection_1798521407373.jpg" alt="Cloud 9 Workshop Box Merch" class="w-full h-auto object-contain transition duration-200 group-hover:scale-[1.02]" />
-              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold opacity-90 group-hover:opacity-100">🔍 Zoom</span>
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold">🔍 Zoom</span>
               <div class="px-3 py-2 text-xs font-bold text-center border-t border-[var(--border)]">Spring · Cloud 9 Quick Draw Box</div>
             </div>
             <div onclick="openLightbox('./backpack_merch_collection_1798521408367.jpg', 'Summer · Backpack Adventure — Full Premium Collection Showcase')" class="group relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--background)] cursor-zoom-in">
               <img src="./backpack_merch_collection_1798521408367.jpg" alt="Backpack Adventure Workshop Box Merch" class="w-full h-auto object-contain transition duration-200 group-hover:scale-[1.02]" />
-              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold opacity-90 group-hover:opacity-100">🔍 Zoom</span>
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[11px] font-semibold">🔍 Zoom</span>
               <div class="px-3 py-2 text-xs font-bold text-center border-t border-[var(--border)]">Summer · Backpack Adventure Box</div>
             </div>
           </div>
-          <p class="text-xs text-[var(--muted-foreground)] bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
-            <strong>Clarification:</strong> The three lookbook photos above showcase the <strong>Full Premium Collection</strong> (equivalent to the $750 Premium Museum/Camp Box). Click any photo to zoom in, and see the visual tier breakdown right below for what is included in Starter vs. Complete vs. Premium.
+          <p class="text-[var(--muted-foreground)] bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
+            <strong>Clarification:</strong> The three lookbook photos above showcase the <strong>Full Premium Collection</strong> ($750/box). Click any image to zoom, and use the 3-game tier selector below to inspect Starter vs. Complete vs. Premium contents.
           </p>
         </div>
       </section>
 
-      <!-- Visual 3-Tier Comparison Image (3-Game Selector) -->
+      <!-- Visual 3-Tier Breakdown by Game -->
       <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Exact Visual Breakdown · Per-Child Kit Contents by Game</span>
-            <h2 class="text-xl font-extrabold mt-0.5">What's Inside Each Tier (Starter vs. Complete vs. Premium)</h2>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Exact Per-Child Contents by Game</span>
+            <h2 class="font-extrabold mt-0.5">What's Inside Each Tier (Starter vs. Complete vs. Premium)</h2>
           </div>
           <div class="flex flex-wrap items-center gap-1.5 text-xs">
             <button id="kitGame-mandala" onclick="selectKitGame('mandala')" class="px-3 py-1.5 rounded-lg border border-amber-600 bg-amber-600 text-white font-semibold cursor-pointer">Make a Mandala</button>
@@ -279,348 +375,304 @@
           </div>
         </div>
 
-        <div id="kitVisualWrap" onclick="openCurrentKitLightbox()" class="group relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--background)] cursor-zoom-in">
+        <div onclick="openCurrentKitLightbox()" class="group relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--background)] cursor-zoom-in">
           <img id="kitVisualImg" src="./workshop_box_tiers_visual_1798524173989.jpg" alt="Per-child kit contents" class="w-full h-auto max-h-[500px] object-contain" />
           <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-black/65 text-white text-xs font-semibold">🔍 Click to Zoom</span>
         </div>
 
-        <div id="kitTierGrid" class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-center text-xs"></div>
+        <div id="kitTierGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3"></div>
       </section>
 
-      <!-- 3 Box Tiers -->
+      <!-- 3 Box Tiers Economics -->
       <section class="grid grid-cols-1 lg:grid-cols-3 gap-4">
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
-          <div class="space-y-2.5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm">
+          <div class="space-y-2">
             <div class="flex items-center justify-between">
-              <h2 class="text-lg font-extrabold">Starter Box</h2>
+              <h2 class="font-extrabold">Starter Box</h2>
               <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--background)] border border-[var(--border)]">25 Kids</span>
             </div>
-            <div class="text-3xl font-extrabold font-mono">$290 <span class="text-xs font-normal text-[var(--muted-foreground)]">($11.60 / kid)</span></div>
-            <p class="text-xs text-[var(--muted-foreground)]">Digital license + lightweight physical essentials.</p>
-            <ul class="space-y-1.5 text-xs pt-1">
-              <li>• 25× Spiral themed pocket sketchbooks</li>
-              <li>• 25× Waterproof vinyl sticker packs</li>
-              <li>• 25× Embroidered patches OR hard-enamel pins</li>
-              <li>• 25× Woven wristbands + 25× 3D fridge magnets</li>
-              <li>• Private digital room code + Facilitator PDF + Diplomas</li>
-            </ul>
+            <div class="text-3xl font-extrabold font-mono">$290 <span class="text-xs font-normal text-[var(--muted-foreground)]">($11.60/kid)</span></div>
+            <p class="text-[var(--muted-foreground)]">Digital license + lightweight physical essentials (sketchbook, stickers, patch/pin, wristband, magnet).</p>
           </div>
-          <div class="pt-3 border-t border-[var(--border)] text-xs flex justify-between">
-            <span class="text-[var(--muted-foreground)]">China COGS + Ship: ~$95</span>
-            <strong class="text-emerald-600 dark:text-emerald-400">Net: ~$195 (~67%)</strong>
+          <div class="pt-3 border-t border-[var(--border)] text-xs space-y-0.5">
+            <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">COGS + Freight (excl. VAT/duties):</span><span class="font-mono">~$95</span></div>
+            <div class="flex justify-between font-bold text-emerald-600 dark:text-emerald-400"><span>Est. Gross Margin:</span><span class="font-mono">~$195 (~67%)</span></div>
           </div>
         </div>
 
-        <div class="bg-[var(--card)] border-2 border-emerald-600 rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
-          <div class="space-y-2.5">
+        <div class="bg-[var(--card)] border-2 border-emerald-600 rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm">
+          <div class="space-y-2">
             <div class="flex items-center justify-between">
-              <h2 class="text-lg font-extrabold">Complete Workshop Box</h2>
+              <h2 class="font-extrabold">Complete Workshop Box</h2>
               <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-600 text-white">Recommended</span>
             </div>
-            <div class="text-3xl font-extrabold font-mono">$490 <span class="text-xs font-normal text-[var(--muted-foreground)]">($19.60 / kid)</span></div>
-            <p class="text-xs text-[var(--muted-foreground)]">Everything pre-packed inside each child's own tote bag.</p>
-            <ul class="space-y-1.5 text-xs pt-1">
-              <li>• <strong>Everything in Starter Box</strong></li>
-              <li>• 25× Printed canvas tote bags (doubles as packaging!)</li>
-              <li>• 25× Zippered canvas pencil cases + 12 colored pencils</li>
-              <li>• 25× Hair clips / PVC shoe charms OR washi tape rolls</li>
-              <li>• 25× Field tools (wooden magnifying glass or cloud viewfinder)</li>
-            </ul>
+            <div class="text-3xl font-extrabold font-mono">$490 <span class="text-xs font-normal text-[var(--muted-foreground)]">($19.60/kid)</span></div>
+            <p class="text-[var(--muted-foreground)]">Starter + printed canvas tote (doubles as packaging), pencil case + 12 pencils, hair clips/washi, and field tool.</p>
           </div>
-          <div class="pt-3 border-t border-[var(--border)] text-xs flex justify-between">
-            <span class="text-[var(--muted-foreground)]">China COGS + Ship: ~$210</span>
-            <strong class="text-emerald-600 dark:text-emerald-400">Net: ~$280 (~57%)</strong>
+          <div class="pt-3 border-t border-[var(--border)] text-xs space-y-0.5">
+            <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">COGS + Freight (excl. VAT/duties):</span><span class="font-mono">~$210</span></div>
+            <div class="flex justify-between font-bold text-emerald-600 dark:text-emerald-400"><span>Est. Gross Margin:</span><span class="font-mono">~$280 (~57%)</span></div>
           </div>
         </div>
 
-        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
-          <div class="space-y-2.5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm">
+          <div class="space-y-2">
             <div class="flex items-center justify-between">
-              <h2 class="text-lg font-extrabold">Premium Museum / Camp</h2>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-600 dark:text-amber-400">VIP Edition</span>
+              <h2 class="font-extrabold">Premium Museum / Camp</h2>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-400">VIP Edition</span>
             </div>
-            <div class="text-3xl font-extrabold font-mono">$750 <span class="text-xs font-normal text-[var(--muted-foreground)]">($30.00 / kid)</span></div>
-            <p class="text-xs text-[var(--muted-foreground)]">Flagship keepsake bundle for camps, museums &amp; Cyprus.</p>
-            <ul class="space-y-1.5 text-xs pt-1">
-              <li>• <strong>Everything in Complete Workshop Box</strong></li>
-              <li>• 25× Embroidered kids' sun bucket hats</li>
-              <li>• 25× Fuzzy hero plush backpack charms (with in-game code)</li>
-              <li>• Group wooden rubber stamp &amp; ink pad set</li>
-              <li>• On-site print-ready art gallery poster kit</li>
-            </ul>
+            <div class="text-3xl font-extrabold font-mono">$750 <span class="text-xs font-normal text-[var(--muted-foreground)]">($30.00/kid)</span></div>
+            <p class="text-[var(--muted-foreground)]">Complete + embroidered bucket hat, hero plush charm (CE/EN71 tested), wooden stamp kit &amp; gallery poster pack.</p>
           </div>
-          <div class="pt-3 border-t border-[var(--border)] text-xs flex justify-between">
-            <span class="text-[var(--muted-foreground)]">China COGS + Ship: ~$340</span>
-            <strong class="text-emerald-600 dark:text-emerald-400">Net: ~$410 (~55%)</strong>
+          <div class="pt-3 border-t border-[var(--border)] text-xs space-y-0.5">
+            <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">COGS + Freight (excl. VAT/duties):</span><span class="font-mono">~$340</span></div>
+            <div class="flex justify-between font-bold text-emerald-600 dark:text-emerald-400"><span>Est. Gross Margin:</span><span class="font-mono">~$410 (~55%)</span></div>
           </div>
         </div>
       </section>
 
-      <!-- DETAILED WORKSHOP PLAYBOOK: PEDAGOGY, TECHNICAL SETUP & TEACHER COMPENSATION -->
-      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Complete Operational Blueprint</span>
-            <h2 class="text-xl font-extrabold mt-0.5">Detailed Workshop Playbook: Pedagogy, Tech &amp; Educator Pay</h2>
-          </div>
-          <div class="flex flex-wrap gap-1.5 text-xs">
-            <button id="pb-btn-run" onclick="switchPlaybook('run')" class="px-3 py-1.5 rounded-lg border border-emerald-600 bg-emerald-600 text-white font-semibold cursor-pointer">1. 90-Min Pedagogical &amp; Tech Script</button>
-            <button id="pb-btn-tech" onclick="switchPlaybook('tech')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer">2. Venue Tech Checklist</button>
-            <button id="pb-btn-staff" onclick="switchPlaybook('staff')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer">3. Who Teaches &amp; Educator Pay</button>
-          </div>
-        </div>
-
-        <!-- PLAYBOOK TAB 1: MINUTE-BY-MINUTE PEDAGOGICAL & TECHNICAL SCRIPT -->
-        <div id="pb-panel-run" class="space-y-3">
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-bold text-base">Phase 1 (00–10 min) · Arrival, Sensory Grounding &amp; Tote Unboxing</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">Zero Screens</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div>
-                <div class="font-semibold text-sm text-emerald-600 dark:text-emerald-400">Pedagogical Goal &amp; Delivery</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Establish calm curiosity and physical ownership. Each child receives their pre-packed canvas tote, writes their name on the sketchbook, and puts on their explorer wristband. Facilitator introduces the 3-minute story prompt (symmetry in nature for Mandala / pareidolia &amp; cloud science for Cloud 9 / habitat ecosystems for Backpack Adventure).</p>
-              </div>
-              <div>
-                <div class="font-semibold text-sm text-sky-600 dark:text-sky-400">Technical Prep (Done 15 Min Before Arrival)</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Facilitator opens the private web/Roblox room on the projector, verifies Wi-Fi (~15 Mbps), confirms tablets are charged (&gt;70%) and pre-loaded on the join screen, and tests 1 sample photo upload or QR scan before children enter.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-bold text-base">Phase 2 (10–35 min) · Guided Outdoor Expedition ("Green Time")</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-600 dark:text-amber-400">25 Min · STEAM Outdoors</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div>
-                <div class="font-semibold text-sm text-emerald-600 dark:text-emerald-400">Pedagogical Goal &amp; Age Adaptation</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Kinesthetic observation &amp; STEAM alignment (botany, cloud types, local wildlife). <strong>Ages 6–8:</strong> focus on colors, shapes, and textures ("find 3 different leaf shapes" or "spot a cloud that looks like an animal"). <strong>Ages 9–12:</strong> classify species/cloud families (cumulus, cirrus) and record 2 Nature Facts in their sketchbook using their magnifier/viewfinder.</p>
-              </div>
-              <div>
-                <div class="font-semibold text-sm text-sky-600 dark:text-sky-400">Technical Execution (Zero Kid Phones Needed!)</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Children do <strong>not</strong> carry phones outdoors. The Lead Facilitator + Assistant carry 1–2 phones to photograph the group's 8–12 best finds (leaves/flowers for Mandala; sky clouds for Cloud 9). On walking back indoors, photos upload in 1 batch: Vision AI matches Mandala finds to our 65 3D assets in ~15 seconds; Cloud 9 loads photos straight into the browser room (0 moderation delay).</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-bold text-base">Phase 3 (35–65 min) · Guided Digital Creation Studio</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-600 dark:text-sky-400">30 Min · Active Creation</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div>
-                <div class="font-semibold text-sm text-emerald-600 dark:text-emerald-400">Pedagogical Goal &amp; Creative Synthesis</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Bridge real-world discovery into structured digital art. <strong>Make a Mandala:</strong> radial symmetry, pattern rhythm, optional Co-Play partner mandalas. <strong>Cloud 9:</strong> 3–4 timed rounds (2 min draw + live peer star appreciation) encouraging divergent imagination. <strong>Backpack Adventure:</strong> cooperative habitat scavenger hunt reinforcing the species spotted outdoors.</p>
-              </div>
-              <div>
-                <div class="font-semibold text-sm text-sky-600 dark:text-sky-400">Technical Execution &amp; Safeguards</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5"><strong>Cloud 9 Web:</strong> Kids scan the projected QR code on venue iPads/Chromebooks, enter first name only (no accounts/PII). <strong>Mandala / Backpack:</strong> Pre-signed venue tablets enter the 6-digit <code>PartyCode</code> / <code>ExplorerCode</code> to join the isolated reserved server with pre-populated backpacks. Facilitator has 1-tap timer pause and 1-tap "Hide Drawing" moderation control.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-bold text-base">Phase 4 (65–80 min) · Big-Screen Gallery &amp; Paper Craft Bridge</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-500/15 text-purple-600 dark:text-purple-400">15 Min · Screen → Paper</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div>
-                <div class="font-semibold text-sm text-emerald-600 dark:text-emerald-400">Pedagogical Goal (Social-Emotional Pride)</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Every child's work is projected on the big screen and celebrated ("What story is in your cloud?" / "Which leaf is your favorite ring?"). For ages 6–7, use <strong>Non-Competitive Showcase Mode</strong> (everyone wins a creative award like "Most Colorful" or "Wildest Imagination") so no young child feels discouraged.</p>
-              </div>
-              <div>
-                <div class="font-semibold text-sm text-sky-600 dark:text-sky-400">Technical Export &amp; Printing</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Facilitator clicks <strong>"Export Session PDF"</strong> in the Host Web Portal: generates crisp vector SVG mandala coloring pages (via our existing Vercel renderer) or framed Cloud 9 art cards in ~5 seconds. Print on-site on a standard color inkjet/laser printer (or email the private gallery link to parents), and kids sign/color their sheet with their new pencils.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-bold text-base">Phase 5 (80–90 min) · Graduation Ceremony &amp; Home Anchors</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">10 Min · Retention</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div>
-                <div class="font-semibold text-sm text-emerald-600 dark:text-emerald-400">Pedagogical &amp; Brand Reinforcement</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Hand-written certificate award + physical <strong>embroidered patch / enamel pin</strong> + <strong>3D fridge magnet</strong> (explicitly telling kids: <em>"Use this magnet to hang your art on the fridge tonight!"</em>). Group photo in bucket hats / holding totes.</p>
-              </div>
-              <div>
-                <div class="font-semibold text-sm text-sky-600 dark:text-sky-400">Post-Session Cleanup &amp; Privacy</div>
-                <p class="text-[var(--muted-foreground)] mt-0.5">Session room auto-locks; temporary cloud/nature photos auto-delete after 24–72 hours for COPPA/GDPR peace of mind. Optional QR card in the tote invites parents to download Goode Goode games at home (or buy extra plush charms at the venue desk).</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PLAYBOOK TAB 2: VENUE TECHNICAL CHECKLIST -->
-        <div id="pb-panel-tech" class="hidden grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="font-bold text-base">Hardware &amp; Connectivity Requirements</div>
-            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
-              <li>• <strong>Devices:</strong> 1:1 (25 tablets) OR 2:1 buddy pairs (12–13 tablets — actually boosts collaboration for ages 6–8!). Works on iPads, Android tablets, or school Chromebooks.</li>
-              <li>• <strong>Wi-Fi:</strong> Standard classroom/gallery Wi-Fi (15+ Mbps). <strong>Zero signal needed outdoors</strong> — field journals work 100% offline.</li>
-              <li>• <strong>Display:</strong> 1 projector, smart TV, or large monitor connected to the facilitator's laptop/tablet for the QR code &amp; gallery reveal.</li>
-              <li>• <strong>Optional Printer:</strong> Standard A4 color printer on-site (~15 sec/page) for instant take-home coloring pages or framed Cloud 9 prints.</li>
-            </ul>
-          </div>
-          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-            <div class="font-bold text-base">Platform &amp; Safety Architecture</div>
-            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
-              <li>• <strong>Cloud 9 Quick Draw (Zero Accounts):</strong> Runs in Safari/Chrome via QR code. No app install, no school firewall Roblox blocks, no child email/login required.</li>
-              <li>• <strong>Make a Mandala / Backpack Adventure:</strong> Uses venue-managed Roblox tablets (pre-logged in) or parent-approved student accounts entering a 6-digit private room code (<code>TeleportService:ReserveServer</code>).</li>
-              <li>• <strong>Zero Public Exposure:</strong> Private rooms block strangers and disable public feed publishing during school sessions; uploaded walk photos auto-purge within 24–72h.</li>
-              <li>• <strong>Rainy-Day Fallback:</strong> Every kit includes 20 curated backup cloud photos &amp; indoor nature discovery cards so bad weather never cancels a paid workshop.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- PLAYBOOK TAB 3: WHO TEACHES, DELIVERY MODELS & EDUCATOR PAY -->
-        <div id="pb-panel-staff" class="hidden space-y-4">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="font-bold text-base">Model A · Institutional Self-Facilitated</span>
-                <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">$0 Labor Cost</span>
-              </div>
-              <p class="text-[var(--muted-foreground)]">
-                <strong>Who teaches:</strong> The school's own art/science teacher, museum educator, or summer camp counselor.
-              </p>
-              <p class="text-[var(--muted-foreground)]">
-                <strong>How they're trained:</strong> Every box includes a 4-page printed <em>Facilitator Script</em> + a <strong>10-minute onboarding video</strong> (QR link). Zero live calls needed from Goode Goode — 100% scalable internationally.
-              </p>
-            </div>
-
-            <div class="p-4 rounded-xl bg-[var(--background)] border border-emerald-600 space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="font-bold text-base">Model B · Goode Goode Hosted (Cyprus / Partners)</span>
-                <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-600 text-white">Premium Ticket</span>
-              </div>
-              <p class="text-[var(--muted-foreground)]">
-                <strong>Who teaches:</strong> Kimberly initially (for Cyprus pilot validation), then contracted local <strong>Art Teachers, Primary Educators, or Environmental Guides</strong>.
-              </p>
-              <p class="text-[var(--muted-foreground)]">
-                <strong>Recommended Staffing Ratio:</strong> 1 adult per 10–12 kids. For up to 12 kids: <strong>1 Lead Educator</strong>. For 13–25 kids: <strong>1 Lead Educator + 1 Junior Assistant</strong> (handles tablets, photo uploads &amp; printing).
-              </p>
-            </div>
-          </div>
-
-          <!-- Educator Pay Benchmarks & Cyprus P&L -->
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-            <div class="lg:col-span-6 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
-              <div class="font-bold text-base">Educator &amp; Facilitator Pay Structure (Per 90-Min Session)</div>
-              <table class="w-full text-left border-collapse">
-                <thead>
-                  <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
-                    <th class="py-2 pr-2">Role (~2.5 hrs incl. prep)</th>
-                    <th class="py-2 px-2">Cyprus / EU</th>
-                    <th class="py-2 pl-2">US / UK</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-[var(--border)]">
-                  <tr>
-                    <td class="py-2 pr-2 font-semibold">Lead Art / Nature Educator</td>
-                    <td class="py-2 px-2 font-mono">€60–€90</td>
-                    <td class="py-2 pl-2 font-mono">$80–$125</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 pr-2 font-semibold">Junior Assistant (15+ kids)</td>
-                    <td class="py-2 px-2 font-mono">€30–€45</td>
-                    <td class="py-2 pl-2 font-mono">$40–$60</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2 pr-2 font-semibold">Optional Merch Upsell Bonus</td>
-                    <td class="py-2 px-2 font-mono" colspan="2">+10% commission on extra gift-shop merch sold to parents</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="lg:col-span-6 p-4 rounded-xl bg-[var(--background)] border border-emerald-600/50 space-y-2">
-              <div class="font-bold text-base text-emerald-600 dark:text-emerald-400">Worked Example: 1 Hosted Cyprus Workshop (20 Kids)</div>
-              <div class="space-y-1.5 font-mono text-sm">
-                <div class="flex justify-between"><span>Ticket Revenue (20 kids × €35)</span><strong>€700</strong></div>
-                <div class="flex justify-between text-[var(--muted-foreground)]"><span>− Complete Kit COGS (20 × €8.00)</span><span>−€160</span></div>
-                <div class="flex justify-between text-[var(--muted-foreground)]"><span>− Lead Art Educator (flat fee)</span><span>−€75</span></div>
-                <div class="flex justify-between text-[var(--muted-foreground)]"><span>− Junior Assistant (tech/print)</span><span>−€35</span></div>
-                <div class="flex justify-between pt-2 border-t border-[var(--border)] text-base font-extrabold text-emerald-600 dark:text-emerald-400">
-                  <span>Net Profit (1 Afternoon · 61% Margin)</span><span>+€430</span>
-                </div>
-              </div>
-              <p class="text-xs text-[var(--muted-foreground)] pt-1">
-                *Excludes extra gift-shop merch upsells (plush charms/bucket hats bought by parents at pickup), which typically add another €80–€150 net per session.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Interactive B2B Box Order & Cashflow Calculator -->
+      <!-- Interactive B2B Calculator -->
       <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
         <div>
-          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Unit Economics &amp; Cashflow</span>
-          <h2 class="text-xl font-extrabold mt-0.5">Interactive B2B Workshop-in-a-Box Profit Calculator</h2>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Interactive Unit Economics</span>
+          <h2 class="font-extrabold mt-0.5">B2B Box Profit &amp; 50% Upfront Deposit Calculator</h2>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
           <div class="lg:col-span-5 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-4">
-            <div class="space-y-1.5">
-              <div class="font-semibold text-sm">Select Box Tier (25 Kids / Box)</div>
-              <div class="grid grid-cols-3 gap-1.5 text-xs">
-                <button id="boxTierStarter" onclick="selectBoxTier('starter')" class="px-2 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] font-semibold cursor-pointer">Starter<br/>$290</button>
-                <button id="boxTierComplete" onclick="selectBoxTier('complete')" class="px-2 py-2 rounded-lg border border-emerald-600 bg-emerald-600 text-white font-semibold cursor-pointer">Complete<br/>$490</button>
-                <button id="boxTierPremium" onclick="selectBoxTier('premium')" class="px-2 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] font-semibold cursor-pointer">Premium<br/>$750</button>
-              </div>
+            <div class="grid grid-cols-3 gap-1.5 text-xs">
+              <button id="boxTierStarter" onclick="selectBoxTier('starter')" class="px-2 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] font-semibold cursor-pointer">Starter<br/>$290</button>
+              <button id="boxTierComplete" onclick="selectBoxTier('complete')" class="px-2 py-2 rounded-lg border border-emerald-600 bg-emerald-600 text-white font-semibold cursor-pointer">Complete<br/>$490</button>
+              <button id="boxTierPremium" onclick="selectBoxTier('premium')" class="px-2 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] font-semibold cursor-pointer">Premium<br/>$750</button>
             </div>
-
             <div class="space-y-1">
               <div class="flex justify-between font-semibold text-sm">
                 <label for="boxesPerMonth">B2B Boxes Sold / Month</label>
-                <span id="boxesPerMonthVal" class="font-mono text-[var(--primary)]">10 boxes (250 kids)</span>
+                <span id="boxesPerMonthVal" class="font-mono text-emerald-600 dark:text-emerald-400">8 boxes (200 kids)</span>
               </div>
-              <input id="boxesPerMonth" type="range" min="1" max="50" step="1" value="10" oninput="recalcBox()" class="w-full accent-[var(--primary)]" />
+              <input id="boxesPerMonth" type="range" min="1" max="50" step="1" value="8" oninput="recalcBox()" class="w-full accent-emerald-600" />
             </div>
-
-            <p class="text-xs text-[var(--muted-foreground)]">
-              <strong>3-Season Re-Order Advantage:</strong> One school or museum can buy all 3 games per year (Autumn: Make a Mandala, Spring: Cloud 9, Summer: Backpack Adventure) — tripling customer LTV with zero extra acquisition cost.
+            <p class="text-[var(--muted-foreground)]">
+              <strong>3-Season Re-Order Loop:</strong> One institution can run Autumn (Make a Mandala), Spring (Cloud 9), and Summer (Backpack Adventure) — 3× LTV from the same buyer.
             </p>
           </div>
 
           <div class="lg:col-span-7 grid grid-cols-2 gap-3">
             <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
               <div class="text-xs text-[var(--muted-foreground)]">Monthly Gross Revenue</div>
-              <div id="boxMonthlyRev" class="text-2xl font-extrabold mt-1 font-mono">$4,900</div>
+              <div id="boxMonthlyRev" class="text-2xl font-extrabold mt-1 font-mono">$3,920</div>
             </div>
             <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
-              <div class="text-xs text-[var(--muted-foreground)]">Monthly Net Profit (After China COGS + Ship)</div>
-              <div id="boxMonthlyNet" class="text-2xl font-extrabold mt-1 font-mono text-emerald-600 dark:text-emerald-400">$2,800</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Est. Monthly Gross Margin</div>
+              <div id="boxMonthlyNet" class="text-2xl font-extrabold mt-1 font-mono text-emerald-600 dark:text-emerald-400">$2,240</div>
             </div>
             <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
               <div class="text-xs text-[var(--muted-foreground)]">50% Upfront Deposit Cashflow</div>
-              <div id="boxDeposit" class="text-xl font-bold mt-1 font-mono text-[var(--primary)]">$2,450</div>
-              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Fully covers China production before shipping!</div>
+              <div id="boxDeposit" class="text-xl font-bold mt-1 font-mono text-sky-600 dark:text-sky-400">$1,960</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Covers China production before dispatch</div>
             </div>
             <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
-              <div class="text-xs text-[var(--muted-foreground)]">Annualized Net Profit</div>
-              <div id="boxAnnualNet" class="text-xl font-bold mt-1 font-mono text-emerald-600 dark:text-emerald-400">$33,600 / yr</div>
-              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Consolidated cartons · zero inventory risk</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Annualized Gross Margin</div>
+              <div id="boxAnnualNet" class="text-xl font-bold mt-1 font-mono text-emerald-600 dark:text-emerald-400">$26,880 / yr</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Excl. local import VAT/duties</div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- Collapsible Accordions for Operational Playbook -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Expandable Reference Playbook</span>
+          <h2 class="font-extrabold mt-0.5">90-Minute Pedagogical Script, Venue IT &amp; Educator Pay</h2>
+        </div>
+
+        <!-- Accordion 1 -->
+        <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4">
+          <summary class="font-bold text-base cursor-pointer select-none flex items-center justify-between gap-2">
+            <span>1. Minute-by-Minute 90-Min Pedagogical &amp; Technical Script (Ages 6–12)</span>
+            <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">Expand ▾</span>
+          </summary>
+          <div class="mt-4 space-y-3 pt-3 border-t border-[var(--border)]">
+            <div class="p-3.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+              <div class="font-bold">00–10 min · Arrival, Sensory Grounding &amp; Tote Unboxing (Zero Screens)</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Kids receive their pre-packed tote, label their sketchbook, and put on wristbands. Facilitator runs a 3-min story prompt (nature symmetry / cloud pareidolia / habitat ecosystems). Tech prep done 15 min prior: projector QR/code tested, tablets &gt;70% charged.</p>
+            </div>
+            <div class="p-3.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+              <div class="font-bold">10–35 min · Guided Outdoor Expedition (25 min · STEAM)</div>
+              <p class="text-[var(--muted-foreground)] mt-1"><strong>Ages 6–8:</strong> shapes, colors &amp; textures. <strong>Ages 9–12:</strong> species/cloud classification &amp; 2 Nature Facts in sketchbook. Kids carry <strong>no phones</strong> — facilitator snaps 8–12 group finds and batch-uploads on return (2s Vision AI match for Mandala; instant upload for Cloud 9 Web).</p>
+            </div>
+            <div class="p-3.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+              <div class="font-bold">35–65 min · Guided Digital Creation Studio (30 min)</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Cloud 9 Web: scan projected QR on venue tablets (first name only, zero accounts). Mandala / Backpack: enter 6-digit private <code>ReserveServer</code> code on venue tablets with pre-filled backpacks. Facilitator has 1-tap timer pause &amp; 1-tap "Hide Drawing" moderation.</p>
+            </div>
+            <div class="p-3.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+              <div class="font-bold">65–80 min · Big-Screen Gallery &amp; Paper Craft Bridge (15 min)</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Showcase all artwork on projector (non-competitive awards for ages 6–7). 1-click PDF/SVG batch export printed on-site (or emailed to parents); kids sign &amp; color with their new pencils.</p>
+            </div>
+            <div class="p-3.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+              <div class="font-bold">80–90 min · Graduation Ceremony &amp; Privacy Cleanup (10 min)</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Hand out diplomas, embroidered patch / enamel pin, and 3D fridge magnet (to hang their printed art at home). Temporary walk photos auto-purge after 24–72h for COPPA/GDPR compliance.</p>
+            </div>
+          </div>
+        </details>
+
+        <!-- Accordion 2 -->
+        <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4">
+          <summary class="font-bold text-base cursor-pointer select-none flex items-center justify-between gap-2">
+            <span>2. Venue Technical Checklist &amp; Rainy-Day Fallback</span>
+            <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">Expand ▾</span>
+          </summary>
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t border-[var(--border)]">
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• <strong>Tablets:</strong> 1:1 (25 tablets) or 2:1 buddy pairs (12–13 iPads/Chromebooks).</li>
+              <li>• <strong>Wi-Fi:</strong> 15+ Mbps indoors; outdoor walk works 100% offline.</li>
+              <li>• <strong>Display &amp; Print:</strong> 1 projector/TV + optional standard A4 color printer.</li>
+            </ul>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• <strong>Zero Public Exposure:</strong> Private rooms disable public feeds; 24–72h photo auto-purge.</li>
+              <li>• <strong>Rainy-Day Fallback:</strong> Every kit includes 20 curated backup cloud photos &amp; indoor nature cards so bad weather never cancels a paid workshop.</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- Accordion 3 -->
+        <details class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4">
+          <summary class="font-bold text-base cursor-pointer select-none flex items-center justify-between gap-2">
+            <span>3. Who Facilitates, Staffing Ratios &amp; Educator Pay Benchmarks</span>
+            <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">Expand ▾</span>
+          </summary>
+          <div class="mt-4 grid grid-cols-1 lg:grid-cols-2 gap-4 pt-3 border-t border-[var(--border)]">
+            <div class="space-y-2">
+              <p class="text-[var(--muted-foreground)]">
+                <strong>Self-Facilitated (Schools/Museums):</strong> Their own educator runs it via our 4-page script + 10-min video ($0 Goode Goode labor).<br/>
+                <strong>Goode Goode Hosted (Cyprus/Partners):</strong> Ratio 1 adult per 10–12 kids (1 Lead Educator + 1 Junior Assistant for 13–25 kids).
+              </p>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                    <th class="py-1.5 pr-2">Role (~2.5h incl. prep)</th>
+                    <th class="py-1.5 px-2">Cyprus / EU</th>
+                    <th class="py-1.5 pl-2">US / UK</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[var(--border)]">
+                  <tr><td class="py-1.5 pr-2 font-semibold">Lead Art/Nature Educator</td><td class="py-1.5 px-2 font-mono">€60–€90</td><td class="py-1.5 pl-2 font-mono">$80–$125</td></tr>
+                  <tr><td class="py-1.5 pr-2 font-semibold">Junior Assistant (15+ kids)</td><td class="py-1.5 px-2 font-mono">€30–€45</td><td class="py-1.5 pl-2 font-mono">$40–$60</td></tr>
+                  <tr><td class="py-1.5 pr-2 font-semibold">Optional Merch Bonus</td><td class="py-1.5 px-2 font-mono" colspan="2">+10% on extra gift-shop merch sold</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--card)] border border-emerald-600/40 space-y-1.5 font-mono text-sm">
+              <div class="font-sans font-bold text-base text-emerald-600 dark:text-emerald-400">Cyprus Hosted Workshop P&amp;L (20 Kids)</div>
+              <div class="flex justify-between"><span>Tickets (20 × €35)</span><strong>€700</strong></div>
+              <div class="flex justify-between text-[var(--muted-foreground)]"><span>− Complete Kit COGS (20 × €8)</span><span>−€160</span></div>
+              <div class="flex justify-between text-[var(--muted-foreground)]"><span>− Lead Educator + Assistant</span><span>−€110</span></div>
+              <div class="flex justify-between pt-2 border-t border-[var(--border)] text-base font-extrabold text-emerald-600 dark:text-emerald-400">
+                <span>Net Profit (61% Margin)</span><span>+€430</span>
+              </div>
+            </div>
+          </div>
+        </details>
+      </section>
     </main>
 
-    <!-- DECK VIEW (IFRAME CONTAINER) -->
+    <!-- ====================================================================== -->
+    <!-- TAB 4: CO-FOUNDER ACTION PLAN & 14-DAY DECISIONS                        -->
+    <!-- ====================================================================== -->
+    <main id="view-plan" class="hidden fade-in max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-7 space-y-4 shadow-sm">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white dark:bg-white dark:text-slate-900 text-xs font-semibold">
+          CO-FOUNDER ALIGNMENT · CLEAR OWNERSHIP &amp; BINARY DECISIONS
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+          Co-Founder Role Split &amp; 14-Day Decision Gate
+        </h1>
+        <p class="text-[var(--muted-foreground)] max-w-3xl">
+          Clear ownership between Nanjing (Engineering + Supply Chain) and Cyprus (Studio Pilots + B2B Sales) so neither co-founder is blocked.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+          <div class="p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-base">Eddie Borbon · Technical Director</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-600 dark:text-sky-400">Nanjing, China</span>
+            </div>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• Build the <strong>Unified Host Web Portal</strong> (shared room codes, timer, SVG/PDF export, 24–72h auto-purge).</li>
+              <li>• Implement Roblox <code>ReserveServer</code> &amp; backpack pre-population for Backpack Adventure &amp; Make a Mandala.</li>
+              <li>• Build the <strong>Cloud 9 Standalone QR Web App</strong> (zero Roblox friction).</li>
+              <li>• Post-CNY (Feb/Mar): direct China factory sourcing, physical sample QC &amp; consolidated freight to Cyprus.</li>
+            </ul>
+          </div>
+
+          <div class="p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-base">Kimberly Thompson Panay · CEO</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-400">Cyprus Studio</span>
+            </div>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• Host the first <strong>2 paid Cyprus studio pilot workshops</strong> in January (Backpack Adventure + Make a Mandala).</li>
+              <li>• Arrange local print-on-demand field journals &amp; certificates in Cyprus for zero-inventory Track 1 testing.</li>
+              <li>• Refine the 90-minute pedagogical script &amp; capture parent/kid photo/video proof.</li>
+              <li>• Lead B2B outreach to 5–10 Cyprus/EU schools, botanical gardens, museums, and summer camps.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Interactive Binary Decisions for Kimberly -->
+      <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Sign-Off Checklist · Click to Mark Status</span>
+            <h2 class="font-extrabold mt-0.5">3 Binary Decisions Needed to Kick Off</h2>
+          </div>
+          <span id="decisionSummary" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)]">0 / 3 Approved</span>
+        </div>
+
+        <div class="space-y-3">
+          <div id="dec-card-1" class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="font-bold text-base">Decision 1 · January Pilot Order</div>
+              <p class="text-[var(--muted-foreground)]">Approve launching <strong>Backpack Adventure</strong> + <strong>Make a Mandala</strong> (with manual host asset-picker) in Cyprus first using locally printed sheets, while Eddie builds the Cloud 9 QR Web App.</p>
+            </div>
+            <button id="dec-btn-1" onclick="toggleDecision(1)" class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-bold whitespace-nowrap cursor-pointer hover:opacity-90 transition">
+              Approve ✓
+            </button>
+          </div>
+
+          <div id="dec-card-2" class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="font-bold text-base">Decision 2 · Zero-Waste Code Gate</div>
+              <p class="text-[var(--muted-foreground)]">Agree <strong>not</strong> to build the automated 2-week B2B Vision AI portal until <strong>2 paid Cyprus pilot workshops</strong> are booked and validated.</p>
+            </div>
+            <button id="dec-btn-2" onclick="toggleDecision(2)" class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-bold whitespace-nowrap cursor-pointer hover:opacity-90 transition">
+              Approve ✓
+            </button>
+          </div>
+
+          <div id="dec-card-3" class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="font-bold text-base">Decision 3 · Q2 China Sample Budget (Post-CNY)</div>
+              <p class="text-[var(--muted-foreground)]">Approve a <strong>$150–$200 sample budget</strong> in February/March (post-CNY) for Eddie to source physical patches, sketchbooks, and plush prototypes in China and ship to Cyprus.</p>
+            </div>
+            <button id="dec-btn-3" onclick="toggleDecision(3)" class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-bold whitespace-nowrap cursor-pointer hover:opacity-90 transition">
+              Approve ✓
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================== -->
+    <!-- INDIVIDUAL GAME DECK IFRAME VIEW                                        -->
+    <!-- ====================================================================== -->
     <section id="view-deck" class="hidden flex-1 flex flex-col">
       <div class="bg-[var(--card)] border-b border-[var(--border)] px-4 sm:px-6 py-2 flex items-center justify-between gap-2 text-xs">
-        <button onclick="openView('hub')" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold hover:opacity-85 transition cursor-pointer">
-          ← Back to Portfolio Hub
+        <button onclick="openView(lastMainTab)" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold hover:opacity-85 transition cursor-pointer">
+          ← Back to Strategy Hub
         </button>
         <span id="deckTitle" class="font-semibold text-[var(--muted-foreground)] truncate"></span>
         <a id="openExternalLink" href="#" target="_blank" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] font-medium hover:opacity-85 transition">
@@ -647,59 +699,113 @@
   </div>
 
   <script>
+    const mainTabs = ['verdict', 'track1', 'track2', 'plan'];
+    let lastMainTab = 'verdict';
+
     const decks = {
-      mandala: {
-        title: 'Make a Mandala — Workshop & Party Kits',
-        src: './make_a_mandala_party_kits_presentation.html'
-      },
-      cloud9: {
-        title: 'Cloud 9 Quick Draw — Standalone QR Web & Workshop Kits',
-        src: './cloud9_party_kits_presentation.html'
-      },
-      backpack: {
-        title: 'Backpack Adventure — Wildlife Explorer Kits & Patch Merch',
-        src: './backpack_adventure_party_kits_presentation.html'
-      }
+      mandala: { title: 'Make a Mandala — 9-Slide Feasibility Deck', src: './make_a_mandala_party_kits_presentation.html' },
+      cloud9: { title: 'Cloud 9 Quick Draw — 9-Slide Standalone QR Web Deck', src: './cloud9_party_kits_presentation.html' },
+      backpack: { title: 'Backpack Adventure — 9-Slide Explorer Kit Deck', src: './backpack_adventure_party_kits_presentation.html' }
     };
 
-    const tabIds = ['hub', 'mandala', 'cloud9', 'backpack', 'workshopbox'];
-
     function openView(key) {
-      tabIds.forEach(id => {
+      lastMainTab = key;
+      mainTabs.forEach(id => {
         const el = document.getElementById('tab-' + id);
+        const view = document.getElementById('view-' + id);
         if (id === key) {
           el.className = 'px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-slate-900 text-white border-slate-900';
+          view.classList.remove('hidden');
         } else {
           el.className = 'px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]';
+          view.classList.add('hidden');
         }
       });
-
-      const hub = document.getElementById('view-hub');
-      const box = document.getElementById('view-workshopbox');
-      const deck = document.getElementById('view-deck');
-      const frame = document.getElementById('deckFrame');
-
-      if (key === 'hub') {
-        hub.classList.remove('hidden');
-        box.classList.add('hidden');
-        deck.classList.add('hidden');
-      } else if (key === 'workshopbox') {
-        hub.classList.add('hidden');
-        box.classList.remove('hidden');
-        deck.classList.add('hidden');
-      } else {
-        const info = decks[key];
-        hub.classList.add('hidden');
-        box.classList.add('hidden');
-        deck.classList.remove('hidden');
-        document.getElementById('deckTitle').textContent = info.title;
-        document.getElementById('openExternalLink').href = info.src;
-        if (frame.getAttribute('src') !== info.src) {
-          frame.setAttribute('src', info.src);
-        }
-      }
+      document.getElementById('view-deck').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function openDeck(gameKey) {
+      const info = decks[gameKey];
+      mainTabs.forEach(id => {
+        document.getElementById('view-' + id).classList.add('hidden');
+        document.getElementById('tab-' + id).className = 'px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition border bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]';
+      });
+      const deck = document.getElementById('view-deck');
+      const frame = document.getElementById('deckFrame');
+      deck.classList.remove('hidden');
+      document.getElementById('deckTitle').textContent = info.title;
+      document.getElementById('openExternalLink').href = info.src;
+      if (frame.getAttribute('src') !== info.src) {
+        frame.setAttribute('src', info.src);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Track 2: 3-Game Kit Tier Selector
+    const KIT_GAMES = {
+      mandala: {
+        color: 'amber-600',
+        img: './workshop_box_tiers_visual_1798524173989.jpg',
+        caption: 'Make a Mandala Box — Left: Starter ($290) · Center: Complete ($490) · Right: Premium ($750)',
+        starter: 'Botanical mandala sketchbook, leaf stickers, embroidered patch or enamel pin, "Nature Artist" wristband, 3D leaf magnet',
+        complete: '+ Printed botanical canvas tote, leaf pencil case + 12 pencils, pressed-flower hair clips / washi tape, wooden magnifying glass',
+        premium: '+ Sage embroidered sun bucket hat, fuzzy woodland bird plush charm (CE/EN71 tested), wooden leaf stamp & ink set'
+      },
+      cloud9: {
+        color: 'sky-500',
+        img: './cloud9_merch_collection_1798521407373.jpg',
+        caption: 'Cloud 9 Quick Draw Box — Full Collection Lookbook (Starter $290 → Complete $490 → Premium $750)',
+        starter: 'Cloud-doodle spiral sketchbook, sky stickers, smiling-cloud enamel pin, "Cloud Spotter" wristband, 3D cloud fridge magnet',
+        complete: '+ Cream gallery canvas tote, sky-blue pencil case + 12 pencils, cloud/star hair clips or rainbow washi tape, pocket cloud viewfinder',
+        premium: '+ Sky-blue embroidered cloud bucket hat, fuzzy smiling cumulus plush charm (CE/EN71 tested), cloud rubber stamps & print pack'
+      },
+      backpack: {
+        color: 'emerald-600',
+        img: './backpack_merch_collection_1798521408367.jpg',
+        caption: 'Backpack Adventure Box — Full Collection Lookbook (Starter $290 → Complete $490 → Premium $750)',
+        starter: 'Kraft wildlife field journal (30 Fun Facts), animal stickers, embroidered habitat patch, "Junior Explorer" wristband, 3D frog magnet',
+        complete: '+ Forest canvas explorer tote (or trail water bottle), olive pencil case + 12 pencils, ladybug/butterfly hair clips or shoe charms, wooden magnifier',
+        premium: '+ Olive embroidered ranger bucket hat, fuzzy tree-frog / owl plush charm (CE/EN71 tested), wooden animal-paw stamp & ink set'
+      }
+    };
+    let activeKitGame = 'mandala';
+
+    function selectKitGame(gameKey) {
+      activeKitGame = gameKey;
+      const g = KIT_GAMES[gameKey];
+      document.getElementById('kitVisualImg').src = g.img;
+      document.getElementById('kitTierGrid').innerHTML = `
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+          <div class="font-bold">Starter Box · $290 ($11.60/kid)</div>
+          <p class="text-[var(--muted-foreground)] mt-1">${g.starter}</p>
+        </div>
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border-2 border-emerald-600">
+          <div class="font-bold text-emerald-600 dark:text-emerald-400">Complete Box · $490 ($19.60/kid)</div>
+          <p class="text-[var(--muted-foreground)] mt-1">${g.complete}</p>
+        </div>
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+          <div class="font-bold">Premium Box · $750 ($30.00/kid)</div>
+          <p class="text-[var(--muted-foreground)] mt-1">${g.premium}</p>
+        </div>
+      `;
+      ['mandala', 'cloud9', 'backpack'].forEach(k => {
+        const btn = document.getElementById('kitGame-' + k);
+        if (!btn) return;
+        const c = KIT_GAMES[k].color;
+        btn.className = k === gameKey
+          ? `px-3 py-1.5 rounded-lg border border-${c} bg-${c} text-white font-semibold cursor-pointer`
+          : 'px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer';
+      });
+    }
+
+    function openCurrentKitLightbox() {
+      const g = KIT_GAMES[activeKitGame];
+      openLightbox(g.img, g.caption);
+    }
+    selectKitGame('mandala');
+
+    // Track 2: B2B Box Calculator
     const BOX_TIERS = {
       starter: { price: 290, cost: 95 },
       complete: { price: 490, cost: 210 },
@@ -733,84 +839,23 @@
     }
     recalcBox();
 
-    // 3-Game Kit Tier Visual Selector
-    const KIT_GAMES = {
-      mandala: {
-        color: 'amber-600',
-        img: './workshop_box_tiers_visual_1798524173989.jpg',
-        caption: 'Make a Mandala Box — Left: Starter ($290) · Center: Complete ($490) · Right: Premium ($750)',
-        starter: 'Botanical mandala sketchbook, leaf stickers, embroidered patch or enamel pin, "Nature Artist" wristband, 3D leaf magnet',
-        complete: '+ Printed botanical canvas tote, leaf pencil case + 12 pencils, pressed-flower hair clips / washi tape, wooden magnifying glass',
-        premium: '+ Sage embroidered sun bucket hat, fuzzy woodland bird plush charm (w/ in-game code), wooden leaf stamp & ink set'
-      },
-      cloud9: {
-        color: 'sky-500',
-        img: './cloud9_merch_collection_1798521407373.jpg',
-        caption: 'Cloud 9 Quick Draw Box — Full Collection Lookbook (Starter $290 → Complete $490 → Premium $750)',
-        starter: 'Cloud-doodle spiral sketchbook, sky stickers, smiling-cloud enamel pin, "Cloud Spotter" wristband, 3D cloud fridge magnet',
-        complete: '+ Cream gallery canvas tote, sky-blue pencil case + 12 pencils, cloud/star hair clips or rainbow washi tape, pocket cloud viewfinder',
-        premium: '+ Sky-blue embroidered cloud bucket hat, fuzzy smiling cumulus plush charm, cloud rubber stamps & on-site art print pack'
-      },
-      backpack: {
-        color: 'emerald-600',
-        img: './backpack_merch_collection_1798521408367.jpg',
-        caption: 'Backpack Adventure Box — Full Collection Lookbook (Starter $290 → Complete $490 → Premium $750)',
-        starter: 'Kraft wildlife field journal (30 Fun Facts), animal stickers, embroidered habitat patch, "Junior Explorer" wristband, 3D frog magnet',
-        complete: '+ Forest canvas explorer tote (or trail water bottle), olive pencil case + 12 pencils, ladybug/butterfly hair clips or shoe charms, wooden magnifier',
-        premium: '+ Olive embroidered ranger bucket hat, fuzzy tree-frog / owl plush charm (w/ in-game code), wooden animal-paw stamp & ink set'
+    // Tab 4: Binary Decision Toggles
+    const approvedDecisions = { 1: false, 2: false, 3: false };
+    function toggleDecision(n) {
+      approvedDecisions[n] = !approvedDecisions[n];
+      const card = document.getElementById('dec-card-' + n);
+      const btn = document.getElementById('dec-btn-' + n);
+      if (approvedDecisions[n]) {
+        card.className = 'p-4 rounded-xl bg-emerald-500/10 border-2 border-emerald-600 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
+        btn.className = 'px-4 py-2 rounded-lg border border-emerald-600 bg-emerald-600 text-white text-xs font-bold whitespace-nowrap cursor-pointer hover:opacity-90 transition';
+        btn.textContent = 'Approved ✓';
+      } else {
+        card.className = 'p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3';
+        btn.className = 'px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-bold whitespace-nowrap cursor-pointer hover:opacity-90 transition';
+        btn.textContent = 'Approve ✓';
       }
-    };
-    let activeKitGame = 'mandala';
-
-    function selectKitGame(gameKey) {
-      activeKitGame = gameKey;
-      const g = KIT_GAMES[gameKey];
-      document.getElementById('kitVisualImg').src = g.img;
-      document.getElementById('kitTierGrid').innerHTML = `
-        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] text-left">
-          <div class="font-bold">Starter Box · $290 ($11.60/kid)</div>
-          <p class="text-[var(--muted-foreground)] mt-1">${g.starter}</p>
-        </div>
-        <div class="p-3 rounded-lg bg-[var(--background)] border-2 border-emerald-600 text-left">
-          <div class="font-bold text-emerald-600 dark:text-emerald-400">Complete Box · $490 ($19.60/kid)</div>
-          <p class="text-[var(--muted-foreground)] mt-1">${g.complete}</p>
-        </div>
-        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] text-left">
-          <div class="font-bold">Premium Box · $750 ($30.00/kid)</div>
-          <p class="text-[var(--muted-foreground)] mt-1">${g.premium}</p>
-        </div>
-      `;
-      ['mandala', 'cloud9', 'backpack'].forEach(k => {
-        const btn = document.getElementById('kitGame-' + k);
-        if (!btn) return;
-        const c = KIT_GAMES[k].color;
-        btn.className = k === gameKey
-          ? `px-3 py-1.5 rounded-lg border border-${c} bg-${c} text-white font-semibold cursor-pointer`
-          : 'px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer';
-      });
-    }
-
-    function openCurrentKitLightbox() {
-      const g = KIT_GAMES[activeKitGame];
-      openLightbox(g.img, g.caption);
-    }
-
-    selectKitGame('mandala');
-
-    // Playbook Sub-Tabs
-    function switchPlaybook(tab) {
-      ['run', 'tech', 'staff'].forEach(k => {
-        const panel = document.getElementById('pb-panel-' + k);
-        const btn = document.getElementById('pb-btn-' + k);
-        if (!panel || !btn) return;
-        if (k === tab) {
-          panel.classList.remove('hidden');
-          btn.className = 'px-3 py-1.5 rounded-lg border border-emerald-600 bg-emerald-600 text-white font-semibold cursor-pointer';
-        } else {
-          panel.classList.add('hidden');
-          btn.className = 'px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer';
-        }
-      });
+      const count = Object.values(approvedDecisions).filter(Boolean).length;
+      document.getElementById('decisionSummary').textContent = `${count} / 3 Approved`;
     }
 
     // Lightbox Zoom Modal
@@ -818,7 +863,6 @@
     function openLightbox(src, caption) {
       const modal = document.getElementById('lightboxModal');
       const img = document.getElementById('lightboxImg');
-      const cap = document.getElementById('lightboxCaption');
       lbZoomed = false;
       img.src = src;
       img.style.width = '';
@@ -826,7 +870,7 @@
       img.style.maxHeight = '78vh';
       img.style.cursor = 'zoom-in';
       document.getElementById('lightboxZoomBtn').textContent = 'Zoom 1.75×';
-      cap.textContent = caption || '';
+      document.getElementById('lightboxCaption').textContent = caption || '';
       modal.classList.remove('hidden');
     }
 
@@ -855,9 +899,7 @@
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        document.getElementById('lightboxModal').classList.add('hidden');
-      }
+      if (e.key === 'Escape') document.getElementById('lightboxModal').classList.add('hidden');
     });
   </script>
 </body>
