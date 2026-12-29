@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backpack Adventure — Explorer Workshops, B2B Kits &amp; Merch Strategy</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .slide-fade { animation: fadeSlide 0.28s ease-out; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-scroll::-webkit-scrollbar { height: 4px; }
+    .nav-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+    /* Comfortable presentation typography */
+    body { font-size: 16px; }
+    .slide p, .slide li, .slide td, .slide th, .slide label, #modeDetail div.space-y-1 > div {
+      font-size: 0.95rem !important;
+      line-height: 1.6 !important;
+    }
+    .slide .text-sm.font-bold, .slide .font-bold.text-sm {
+      font-size: 1.05rem !important;
+    }
+    #merchCatalogGrid p { font-size: 0.875rem !important; line-height: 1.5 !important; }
+    #merchCatalogGrid span.font-bold { font-size: 0.925rem !important; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 space-y-5 min-w-0">
+
+    <!-- Top Presentation Bar -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-base shrink-0">
+          BA
+        </div>
+        <div class="min-w-0">
+          <div class="text-sm font-bold tracking-tight truncate">Backpack Adventure — Explorer Kits, B2B &amp; Merch</div>
+          <div class="text-xs text-[var(--muted-foreground)] truncate">Wildlife Scavenger Hunts · Cyprus Camps, Parks/Zoos/Schools &amp; Embroidered Patches</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="toggleViewBtn" onclick="toggleViewMode()" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition cursor-pointer">
+          View All Slides
+        </button>
+        <div id="deckControls" class="flex items-center gap-1.5">
+          <button onclick="prevSlide()" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-semibold hover:opacity-85 transition cursor-pointer">← Prev</button>
+          <span id="slideCounter" class="px-2.5 py-1 text-xs font-mono tabular-nums text-[var(--muted-foreground)]">1 / 9</span>
+          <button onclick="nextSlide()" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">Next →</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Progress & Tabs -->
+    <div id="navStrip" class="space-y-2">
+      <div class="w-full h-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div id="progressBar" class="h-full bg-emerald-600 transition-all duration-300" style="width: 11.1%"></div>
+      </div>
+      <nav id="slideTabs" class="nav-scroll flex items-center gap-1.5 overflow-x-auto pb-1 text-xs"></nav>
+    </div>
+
+    <main id="slidesContainer" class="space-y-6">
+
+      <!-- SLIDE 1: HERO & EXECUTIVE VERDICT -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="1. Vision & Verdict">
+        <div class="relative bg-gradient-to-br from-emerald-700 via-emerald-600 to-amber-500 p-6 sm:p-9 text-white overflow-hidden">
+          <svg class="absolute right-4 bottom-2 w-56 h-36 opacity-20 pointer-events-none" viewBox="0 0 240 140" fill="none">
+            <path d="M10 130 L70 40 L125 130 Z" fill="white"/>
+            <path d="M85 130 L155 25 L225 130 Z" fill="white"/>
+            <circle cx="195" cy="30" r="16" fill="#FDE047"/>
+          </svg>
+          <div class="relative z-10 space-y-2 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/30 backdrop-blur-sm text-white text-xs font-semibold">
+              VERDICT: STRONGEST B2B &amp; PHYSICAL PATCH FIT · SKIP B2C-ONLY BIRTHDAY KITS
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+              Backpack Adventure — Wildlife Explorer Kits &amp; Patch Merch
+            </h1>
+            <p class="text-sm text-white/95 leading-relaxed">
+              Backpack Adventure already has <strong>30 wildlife species with educational Fun Facts</strong>, <strong>8 habitats</strong>, and <strong>scout-style habitat patches</strong>. That makes it a natural fit for <strong>Nature Centers, Zoos, Summer Camps, Schools, and Cyprus Explorer Workshops</strong> — supercharged by real <strong>embroidered backpack patches</strong> sourced directly from China at &lt;$0.80/unit.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Built-In Curriculum</div>
+              <div class="text-2xl font-extrabold mt-1">30 Species · 8 Biomes</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Forest, River, Wetland, Meadow, Mountain, Cave — every species already has vetted Fun Facts ready for field guides.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Secret Merch Weapon</div>
+              <div class="text-2xl font-extrabold mt-1">$0.35–$0.80 / Patch</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Embroidered iron-on/velcro habitat patches from China ship flat, have no choking-hazard plush rules, and sell at 85%+ margin.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">B2B License + Patch Pack</div>
+              <div class="text-2xl font-extrabold mt-1">$199–$399</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">One school, zoo, park, or summer camp buys a 25–30 kid explorer kit + physical patches in a single order.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs space-y-1">
+            <div class="font-bold text-sm">Core Strategic Recommendation</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Do <strong>not</strong> build a complex custom photo-upload backend for Backpack Adventure. Instead, pair our existing Roblox game with <strong>printable Outdoor Wildlife Field Guides</strong> + <strong>in-game Group Explorer Codes</strong> (unlocking matching habitat badges/hunts) + <strong>real embroidered patches &amp; plush animal charms</strong> — validated first via Cyprus Explorer Workshops and pitched to zoos, nature centers, and summer camps.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: HOW THE OUTDOOR-TO-DIGITAL EXPLORER LOOP WORKS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="2. Explorer Loop">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Screen Time to Green Time · Core Experience</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Outdoor Wildlife Hunt → Digital Backpack → Real Patch Reward</h2>
+          </div>
+          <div class="inline-flex rounded-xl border border-[var(--border)] bg-[var(--background)] p-1 text-xs">
+            <button id="btnModeA" onclick="selectMode('LEAN')" class="px-3 py-1.5 rounded-lg font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition">Lean Explorer Code (MVP) ✅</button>
+            <button id="btnModeB" onclick="selectMode('AI')" class="px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition">AI Wildlife Photo ID</button>
+          </div>
+        </div>
+
+        <div id="modeDetail" class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-3"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5 text-xs">
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-emerald-600 dark:text-emerald-400">1. Habitat Briefing</div>
+            <p class="text-[var(--muted-foreground)] mt-1">Kids pick a habitat theme (Forest, River, Meadow, Wetland) and get their printed Field Journal checklist.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-emerald-600 dark:text-emerald-400">2. Real-World Hunt</div>
+            <p class="text-[var(--muted-foreground)] mt-1">Spot real birds, insects, frogs, tracks, or plants outdoors with magnifying glasses and mark off Fun Facts.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-emerald-600 dark:text-emerald-400">3. Digital Reward</div>
+            <p class="text-[var(--muted-foreground)] mt-1">Enter the group's <code>ExplorerCode</code> in Backpack Adventure to join a private hunt &amp; unlock a commemorative habitat badge.</p>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-emerald-600 dark:text-emerald-400">4. Real Patch Ceremony</div>
+            <p class="text-[var(--muted-foreground)] mt-1">Facilitator awards each kid a real embroidered habitat patch (or plush animal charm) for their physical school backpack!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: EXISTING GAME ASSETS WE ALREADY HAVE -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="3. Existing Assets">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Zero-Waste Leverage</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">What's Already Built in Backpack Adventure</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="font-bold text-sm">🌲 Forest Habitat</div>
+            <p class="text-[var(--muted-foreground)]">Red Fox, Black Bear, Deer, Raccoon, Blue Jay, Robin, Bee, Ant, Spider, Skunk — already paired with educational Fun Facts.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="font-bold text-sm">🌊 River &amp; Wetland Habitats</div>
+            <p class="text-[var(--muted-foreground)]">Otter, Beaver, Bald Eagle, Frog, Toad, Dragonfly, Eastern Newt, Butterfly, Moose — ideal for lakeside parks &amp; nature reserves.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="font-bold text-sm">🌼 Meadow, Mountain &amp; Cave</div>
+            <p class="text-[var(--muted-foreground)]">Owl, Rabbit, Ladybug, Groundhog, Caterpillar, Brown Bat — covers almost every local park or schoolyard worldwide.</p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs space-y-1.5">
+          <div class="font-bold text-sm">Minimal Roblox Engineering Required (1 Week Max)</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            Unlike Make a Mandala or Cloud 9, Backpack Adventure doesn't need photo uploads, SVG rendering, or moderation pipelines! All we need inside Roblox is a lightweight <strong><code>ExplorerCode</code> redeem modal</strong> (1–2 days) that teleports the group to a private reserved server and unlocks their chosen Habitat Hunt + digital badge — zero <code>IsContentSharingAllowed</code> headaches because there is no user-generated drawing/photo sharing!
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: PHYSICAL MERCH UPSELL — PATCHES + PLUSH CHARMS (CHINA DIRECT) -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="4. Patches & Merch">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Signature Physical Upsell · Direct China Sourcing</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Embroidered Habitat Patches + Plush Animal Backpack Charms</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">80–90% Gross Margin</span>
+          </div>
+
+          <img src="./backpack_merch_1798518842037.jpg" alt="Backpack Adventure embroidered habitat patches and plush frog and owl backpack charms" class="w-full h-auto max-h-[480px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">Embroidered Habitat Patches</div>
+              <div class="font-mono text-emerald-600 dark:text-emerald-400 font-semibold">~$0.35–$0.80 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Iron-on or velcro backing using our existing Forest, River, Meadow, Wetland &amp; Cave patch art! Low MOQ (100 pcs), flat shipping, retails for <strong>$5–$7 each</strong> or $19 for a 4-pack.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">Plush Wildlife Bag Charms</div>
+              <div class="font-mono text-emerald-600 dark:text-emerald-400 font-semibold">~$2.00–$3.50 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Tree Frog, Woodland Owl, Red Fox, Otter. MOQ 300–500 pcs; retails for <strong>$14–$18</strong> in Cyprus, zoo gift shops, and nature center stores.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">Direct China Advantage</div>
+              <div class="font-mono text-[var(--primary)] font-semibold">Zero Middlemen</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Eddie can sample &amp; QC patches and plush directly with Chinese factories and ship consolidated cartons straight to Cyprus or B2B park/zoo partners.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-amber-500/35 text-xs">
+            <div class="font-bold text-amber-600 dark:text-amber-400">Smart Starting Sequence</div>
+            <p class="text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              <strong>Start with Embroidered Patches first!</strong> Patches cost a fraction of plush tooling, weigh almost nothing to ship, and carry far simpler compliance than stuffed toys. Add 1–2 hero plush charms (e.g., Tree Frog + Owl) with EU <strong>CE/EN71</strong> &amp; US <strong>CPSIA</strong> testing once B2B/Cyprus demand is proven.
+            </p>
+          </div>
+
+          <!-- Optional 20-Product Merch Catalog -->
+          <details open class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 text-xs">
+            <summary class="font-bold text-sm cursor-pointer select-none flex items-center justify-between">
+              <span>Optional Expansion Catalog: 20 China-Sourced Merch Ideas (Beyond Patches &amp; Keychains)</span>
+              <span class="text-xs font-normal text-emerald-600 dark:text-emerald-400">Click to toggle ▾</span>
+            </summary>
+            <div class="mt-3 space-y-3">
+              <img src="./backpack_merch_collection_1798521408367.jpg" alt="Backpack Adventure full wildlife explorer merchandise collection flat-lay" class="w-full h-auto max-h-[480px] object-contain bg-[var(--card)] rounded-xl border border-[var(--border)]" />
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="renderMerchCatalog('all')" class="merch-filter px-2.5 py-1 rounded-lg border border-emerald-600 bg-emerald-600 text-white font-semibold cursor-pointer">All (20)</button>
+                <button onclick="renderMerchCatalog('wear')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Wearables &amp; Hair (5)</button>
+                <button onclick="renderMerchCatalog('stationery')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Field Journals &amp; Art (6)</button>
+                <button onclick="renderMerchCatalog('outdoor')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Explorer Gear (5)</button>
+                <button onclick="renderMerchCatalog('keepsake')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Camp &amp; Keepsakes (4)</button>
+              </div>
+              <div id="merchCatalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: HONEST PUSHBACK — WHY B2C STRUGGLES & WHY B2B WINS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="5. B2C Pushback">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Candid Assessment · Why B2C Digital Kits Alone Struggle</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">The B2C Friction Problem — And Why Parks, Camps &amp; Cyprus Win</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">1. Home Roblox Friction</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Just like Make a Mandala, getting 10 kids at a home birthday to bring devices, log into Roblox, and join a private server is stressful for parents.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">2. Paid Ads Don't Pencil</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              A $19–$24 printable scavenger hunt PDF cannot sustain $15–$25 paid ad CAC on a one-off purchase.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">3. Needs Physical Keepsake</span>
+              <span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 font-semibold shrink-0">Key Insight</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Unlike Make a Mandala (which produces art) or Cloud 9 (which produces funny drawings), Backpack Adventure's trophy is a <strong>badge</strong> — so a real embroidered patch makes the reward tangible!
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-emerald-500/50 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">Cyprus Outdoor Explorer Workshops &amp; Camps</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold">High Margin</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Run weekend "Junior Nature Explorer" sessions in Cyprus (€30–€35/child): 30-min outdoor trail hunt + 30-min studio Backpack Adventure play on controlled tablets + 1 real embroidered patch to iron onto their backpack!
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-[var(--primary)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">B2B: Zoos, Nature Centers, Summer Camps &amp; Scouts</span>
+              <span class="px-2 py-0.5 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">$199–$399 / Pack</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Summer camps, scout troops, zoos, and nature centers <strong>already buy</strong> physical patches and field activities every season! Selling a turnkey <em>"30-Kid Explorer Pack"</em> (curriculum + Roblox code + 30 embroidered patches) at $249–$349 is an easy institutional buy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: INTERACTIVE REVENUE SIMULATOR -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="6. Revenue Model">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Revenue Model</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Interactive Revenue Simulator (B2B Packs + Cyprus + Gift Shops)</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-6 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-4 text-xs">
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bVolume">B2B Camp / Zoo / School Explorer Packs / mo</label>
+                <span id="b2bVolumeVal" class="font-mono text-emerald-600 dark:text-emerald-400">5 orgs</span>
+              </div>
+              <input id="b2bVolume" type="range" min="0" max="40" step="1" value="5" oninput="recalcRevenue()" class="w-full accent-emerald-600" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bPrice">B2B Pack Price (incl. 30 Embroidered Patches)</label>
+                <span id="b2bPriceVal" class="font-mono text-emerald-600 dark:text-emerald-400">$249</span>
+              </div>
+              <input id="b2bPrice" type="range" min="99" max="449" step="10" value="249" oninput="recalcRevenue()" class="w-full accent-emerald-600" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="cyprusEvents">Cyprus Explorer Workshops / mo ($320 net)</label>
+                <span id="cyprusEventsVal" class="font-mono text-emerald-600 dark:text-emerald-400">3 events</span>
+              </div>
+              <input id="cyprusEvents" type="range" min="0" max="12" step="1" value="3" oninput="recalcRevenue()" class="w-full accent-emerald-600" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="merchPacks">Wholesale Patch / Charm Gift-Shop Cartons / mo ($400)</label>
+                <span id="merchPacksVal" class="font-mono text-emerald-600 dark:text-emerald-400">2 orders</span>
+              </div>
+              <input id="merchPacks" type="range" min="0" max="20" step="1" value="2" oninput="recalcRevenue()" class="w-full accent-emerald-600" />
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-3">
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Monthly Gross Revenue</div>
+                <div id="monthlyRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums">$3,005</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Annualized Run-Rate</div>
+                <div id="annualRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums text-emerald-600 dark:text-emerald-400">$36,060</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Est. Patch/Merch COGS</div>
+                <div id="monthlyCost" class="text-xl font-bold mt-1 font-mono tabular-nums">$300</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Est. Gross Margin</div>
+                <div id="grossMargin" class="text-xl font-bold mt-1 font-mono tabular-nums text-emerald-600 dark:text-emerald-400">90.0%</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2 text-xs">
+              <div class="font-semibold">Revenue Mix Breakdown</div>
+              <div class="w-full h-4 rounded-full overflow-hidden flex bg-[var(--card)] border border-[var(--border)]">
+                <div id="barB2B" class="h-full bg-amber-500 transition-all duration-300" style="width: 41%"></div>
+                <div id="barCyprus" class="h-full bg-emerald-500 transition-all duration-300" style="width: 32%"></div>
+                <div id="barMerch" class="h-full bg-sky-500 transition-all duration-300" style="width: 27%"></div>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2 text-[var(--muted-foreground)] pt-1">
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-500 mr-1"></span>B2B Packs: <strong id="revB2B" class="text-[var(--foreground)]">$1,245</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 mr-1"></span>Cyprus: <strong id="revCyprus" class="text-[var(--foreground)]">$960</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-sky-500 mr-1"></span>Wholesale Merch: <strong id="revMerch" class="text-[var(--foreground)]">$800</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: 3-GAME PORTFOLIO COMPARISON -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="7. 3-Game Matrix">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Portfolio View · Which Game to Launch First?</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Comparing All 3 Goode Goode Games Side by Side</h2>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3 font-semibold">Game</th>
+                <th class="py-2.5 px-3 font-semibold">Best Platform</th>
+                <th class="py-2.5 px-3 font-semibold">MVP Dev Effort</th>
+                <th class="py-2.5 px-3 font-semibold">Strongest B2B Buyer</th>
+                <th class="py-2.5 pl-3 font-semibold">Signature Merch (China)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Make a Mandala</td>
+                <td class="py-3 px-3">Roblox + Web Matcher (65 existing 3D assets)</td>
+                <td class="py-3 px-3 font-mono">1–2d Pilot / 2w Portal</td>
+                <td class="py-3 px-3">Botanical gardens, eco-schools, art studios</td>
+                <td class="py-3 pl-3">3D PVC plant charms + plush woodland pets</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Cloud 9 Quick Draw</td>
+                <td class="py-3 px-3"><strong>Standalone QR Web App</strong> (skip Roblox)</td>
+                <td class="py-3 px-3 font-mono">0d Pilot / 2–3w Web</td>
+                <td class="py-3 px-3">Art galleries, museums, schools, <strong>corporate teams</strong></td>
+                <td class="py-3 pl-3">Fuzzy plush clouds + framed art prints</td>
+              </tr>
+              <tr class="bg-emerald-500/5">
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-emerald-600 dark:text-emerald-400">Backpack Adventure</td>
+                <td class="py-3 px-3">Roblox (<code>ExplorerCode</code>) + Printed Field Guide</td>
+                <td class="py-3 px-3 font-mono font-bold">1–2 Days Total</td>
+                <td class="py-3 px-3">Zoos, parks, nature centers, <strong>summer camps &amp; scouts</strong></td>
+                <td class="py-3 pl-3"><strong>Embroidered habitat patches ($0.50)</strong> + frog/owl plush</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: ROADMAP -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="8. Roadmap">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Execution Plan</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Fastest-to-Market Roadmap of All 3 Games</h2>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3 font-semibold">Phase</th>
+                <th class="py-2.5 px-3 font-semibold">Deliverables</th>
+                <th class="py-2.5 px-3 font-semibold">Dev Effort</th>
+                <th class="py-2.5 pl-3 font-semibold">Cost</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-emerald-600 dark:text-emerald-400">Phase 0<br/><span class="font-normal text-[var(--muted-foreground)]">Patch Sample + Cyprus Pilot</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Order 100–200 embroidered patches (Forest &amp; River) directly in China (~$120 total) + printable Wildlife Field Journal PDF using our 30 Fun Facts. Run 2 Cyprus explorer workshops.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">1–2 Days</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">~$120 sample lot</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Phase 1<br/><span class="font-normal text-[var(--muted-foreground)]">B2B Camp &amp; Park Packs</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Add <code>ExplorerCode</code> private hunt unlock inside Backpack Adventure + pitch $249 "30-Kid Explorer Packs" (field guides + 30 real patches + Roblox code) to camps, zoos, and nature centers.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">3–4 Days</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">$0/mo hosting</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Phase 2<br/><span class="font-normal text-[var(--muted-foreground)]">Plush Charms &amp; Gift Shops</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Produce 1–2 hero plush charms (Tree Frog &amp; Owl) with CE/EN71 testing for wholesale distribution to partner zoo/museum gift shops and Cyprus studio retail.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">0 Dev (Ops)</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">Funded by Phase 1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: FINAL DECISION -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="9. Decision">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Executive Summary</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Recommended Decision &amp; Next Steps</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center">1</div>
+            <div class="font-bold text-sm pt-1">Lowest Engineering Risk</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Needs only 1–2 days of Roblox code (<code>ExplorerCode</code>) and $0/mo backend hosting — zero moderation queues and zero <code>IsContentSharingAllowed</code> issues.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center">2</div>
+            <div class="font-bold text-sm pt-1">Start With Embroidered Patches</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Order a ~$120 sample run of 2 embroidered habitat patches directly in China, pair with printed Field Journals, and test at 2 paid Cyprus Explorer Workshops.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center">3</div>
+            <div class="font-bold text-sm pt-1">Sell $249 Packs to Camps &amp; Parks</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Skip paid B2C birthday ads. Pitch turnkey 30-kid Explorer Packs (field guides + real patches + digital badge) to summer camps, zoos, nature centers, and scout groups.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let currentSlide = 0;
+    let showAll = false;
+
+    const modeData = {
+      LEAN: {
+        badge: 'RECOMMENDED FOR MVP · 1–2 DAYS DEV · $0/MO HOSTING',
+        badgeClass: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400',
+        title: 'Lean Explorer Code + Printable Field Journal + Real Patch',
+        summary: 'Kids do an outdoor nature & wildlife spotting walk using a printed Backpack Adventure Field Journal (built from our 30 Fun Facts), then enter a group ExplorerCode in Roblox to unlock a private habitat hunt & digital badge — and earn a real embroidered patch.',
+        pros: [
+          'Zero external web server or AI API cost ($0/mo ongoing).',
+          'Zero Roblox image moderation or IsContentSharingAllowed issues.',
+          'Works offline in parks, forests, and zoos where mobile signal is weak.',
+          'Real embroidered patch ($0.35–$0.80 from China) gives kids an unforgettable physical trophy.'
+        ],
+        cons: [
+          'Relies on the facilitator/parent checking off outdoor discoveries rather than automated photo recognition (which kids actually enjoy more on a clipboard!).'
+        ]
+      },
+      AI: {
+        badge: 'OPTIONAL PHASE 2 UPGRADE',
+        badgeClass: 'bg-amber-500/15 text-amber-600 dark:text-amber-400',
+        title: 'AI Wildlife Photo Identification (iNaturalist / Vision API)',
+        summary: 'Kids photograph insects, birds, or plants outdoors; a web app identifies the species via Vision LLM and unlocks the closest matching species in their Roblox Backpack Adventure journal.',
+        pros: [
+          'Fun "Pokédex for real nature" hook for older kids (ages 9–13).'
+        ],
+        cons: [
+          'Real wildlife (birds, frogs, deer) moves fast — kids rarely get crisp phone photos outdoors.',
+          'Adds 2+ weeks of web/Open Cloud dev before validating whether institutions even need it.'
+        ]
+      }
+    };
+
+    function selectMode(key) {
+      const d = modeData[key];
+      const btnA = document.getElementById('btnModeA');
+      const btnB = document.getElementById('btnModeB');
+      if (key === 'LEAN') {
+        btnA.className = 'px-3 py-1.5 rounded-lg font-semibold bg-emerald-600 text-white cursor-pointer transition';
+        btnB.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      } else {
+        btnB.className = 'px-3 py-1.5 rounded-lg font-semibold bg-emerald-600 text-white cursor-pointer transition';
+        btnA.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      }
+      document.getElementById('modeDetail').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-sm font-bold">${d.title}</div>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${d.badgeClass}">${d.badge}</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${d.summary}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-1">
+          <div class="space-y-1">
+            <div class="font-semibold text-emerald-600 dark:text-emerald-400">Strengths</div>
+            ${d.pros.map(p => `<div class="text-[var(--foreground)]">✓ ${p}</div>`).join('')}
+          </div>
+          <div class="space-y-1">
+            <div class="font-semibold text-amber-600 dark:text-amber-400">Trade-offs</div>
+            ${d.cons.map(c => `<div class="text-[var(--muted-foreground)]">• ${c}</div>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTabs() {
+      const container = document.getElementById('slideTabs');
+      container.innerHTML = '';
+      slides.forEach((s, idx) => {
+        const btn = document.createElement('button');
+        const active = !showAll && idx === currentSlide;
+        btn.className = `px-2.5 py-1.5 rounded-lg whitespace-nowrap font-medium transition cursor-pointer border ${
+          active ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-[var(--card)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'
+        }`;
+        btn.textContent = s.dataset.title;
+        btn.onclick = () => { if (showAll) toggleViewMode(); goToSlide(idx); };
+        container.appendChild(btn);
+      });
+    }
+
+    function updateDeck() {
+      slides.forEach((s, idx) => {
+        if (showAll) { s.style.display = 'block'; s.classList.remove('slide-fade'); }
+        else {
+          s.style.display = idx === currentSlide ? 'block' : 'none';
+          if (idx === currentSlide) { s.classList.remove('slide-fade'); void s.offsetWidth; s.classList.add('slide-fade'); }
+        }
+      });
+      document.getElementById('slideCounter').textContent = `${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('progressBar').style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
+      document.getElementById('deckControls').style.display = showAll ? 'none' : 'flex';
+      document.getElementById('toggleViewBtn').textContent = showAll ? 'Slide Deck Mode' : 'View All Slides';
+      renderTabs();
+    }
+
+    function goToSlide(idx) { currentSlide = Math.max(0, Math.min(slides.length - 1, idx)); updateDeck(); }
+    function nextSlide() { goToSlide((currentSlide + 1) % slides.length); }
+    function prevSlide() { goToSlide((currentSlide - 1 + slides.length) % slides.length); }
+    function toggleViewMode() { showAll = !showAll; updateDeck(); }
+
+    function recalcRevenue() {
+      const b2bVol = Number(document.getElementById('b2bVolume').value);
+      const b2bPrice = Number(document.getElementById('b2bPrice').value);
+      const cyprusVol = Number(document.getElementById('cyprusEvents').value);
+      const merchVol = Number(document.getElementById('merchPacks').value);
+
+      const revB2B = b2bVol * b2bPrice;
+      const revCyprus = cyprusVol * 320;
+      const revMerch = merchVol * 400;
+      const totalMonthly = revB2B + revCyprus + revMerch;
+      const totalAnnual = totalMonthly * 12;
+
+      // Est COGS: ~$18 per B2B 30-patch pack + ~$10 per Cyprus workshop + ~$100 per wholesale carton
+      const cogs = (b2bVol * 18) + (cyprusVol * 10) + (merchVol * 100);
+      const margin = totalMonthly > 0 ? Math.max(0, ((totalMonthly - cogs) / totalMonthly) * 100) : 0;
+
+      document.getElementById('b2bVolumeVal').textContent = `${b2bVol} orgs`;
+      document.getElementById('b2bPriceVal').textContent = `$${b2bPrice}`;
+      document.getElementById('cyprusEventsVal').textContent = `${cyprusVol} events`;
+      document.getElementById('merchPacksVal').textContent = `${merchVol} orders`;
+
+      document.getElementById('monthlyRev').textContent = `$${totalMonthly.toLocaleString()}`;
+      document.getElementById('annualRev').textContent = `$${totalAnnual.toLocaleString()}`;
+      document.getElementById('monthlyCost').textContent = `$${cogs.toLocaleString()}`;
+      document.getElementById('grossMargin').textContent = `${margin.toFixed(1)}%`;
+
+      document.getElementById('revB2B').textContent = `$${revB2B.toLocaleString()}`;
+      document.getElementById('revCyprus').textContent = `$${revCyprus.toLocaleString()}`;
+      document.getElementById('revMerch').textContent = `$${revMerch.toLocaleString()}`;
+
+      const safe = totalMonthly || 1;
+      document.getElementById('barB2B').style.width = `${(revB2B / safe) * 100}%`;
+      document.getElementById('barCyprus').style.width = `${(revCyprus / safe) * 100}%`;
+      document.getElementById('barMerch').style.width = `${(revMerch / safe) * 100}%`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (showAll) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    const MERCH_CATALOG = [
+      { cat: 'wear', name: '1. Wildlife Acrylic / Resin Hair Clips (Pair)', cost: '$0.35–$0.80', retail: '$7–$10', note: 'Ladybug, butterfly, frog & little owl hair pins — big gift-shop mover.' },
+      { cat: 'wear', name: '2. 3D Soft-PVC Shoe Charms (5-Pack)', cost: '$0.25–$0.55/pc', retail: '$12–$15', note: 'Crocs/Jibbitz-style fox, otter, frog, bear & paw-print charms.' },
+      { cat: 'wear', name: '3. Hard Enamel Habitat & Species Pins', cost: '$0.70–$1.40', retail: '$10–$12', note: 'Collectible National-Park-style pins for Forest, River, Cave & Wetland.' },
+      { cat: 'wear', name: '4. Embroidered Iron-On / Velcro Patches', cost: '$0.35–$0.80', retail: '$5–$7', note: 'Hero SKU — all 8 habitats ready from our existing patch artwork.' },
+      { cat: 'wear', name: '5. Woven / Silicone Explorer Wristbands', cost: '$0.20–$0.50', retail: '$4–$6', note: '"Junior Wildlife Explorer" bands included in every camp kit.' },
+      { cat: 'stationery', name: '6. Pocket Wildlife Field Notebooks', cost: '$1.20–$2.50', retail: '$12–$16', note: 'Rugged kraft-cover field journals with habitat checklists & Fun Facts.' },
+      { cat: 'stationery', name: '7. Waterproof Vinyl Wildlife Sticker Packs', cost: '$0.30–$0.70', retail: '$6–$9', note: '15–20 species stickers for camp canteens, laptops & notebooks.' },
+      { cat: 'stationery', name: '8. Woodland & Habitat Washi Tape (3 Rolls)', cost: '$0.40–$0.80/roll', retail: '$9–$12', note: 'Animal tracks, leaves & river illustrations for kids’ field journals.' },
+      { cat: 'stationery', name: '9. Zippered Canvas Explorer Pencil Cases', cost: '$1.40–$2.80', retail: '$14–$18', note: 'Forest-green canvas with printed wildlife icons for school.' },
+      { cat: 'stationery', name: '10. Branded Colored Pencil Tin (12–24 pcs)', cost: '$1.80–$3.20', retail: '$15–$20', note: 'For sketching spotted birds, bugs & leaves in the field journal.' },
+      { cat: 'stationery', name: '11. Animal-Track Wooden Stamp & Ink Kit', cost: '$1.50–$3.00', retail: '$15–$19', note: 'Real rubber stamps of fox, bear, deer & beaver paw prints!' },
+      { cat: 'outdoor', name: '12. Drawstring / Canvas Explorer Pack', cost: '$1.50–$3.20', retail: '$16–$22', note: 'Lightweight kids’ daypack with velcro zone to stick earned patches.' },
+      { cat: 'outdoor', name: '13. Embroidered Ranger Bucket Hat', cost: '$2.20–$3.80', retail: '$18–$24', note: 'Olive/khaki explorer hat with stitched habitat emblem for camps.' },
+      { cat: 'outdoor', name: '14. Kids’ Trail Water Bottle (Canteen)', cost: '$3.00–$5.00', retail: '$18–$25', note: 'Wildlife wrap print; top-selling zoo & summer camp item.' },
+      { cat: 'outdoor', name: '15. Woven Lanyards & Field-Card Holders', cost: '$0.40–$0.90', retail: '$6–$9', note: 'Clips the scavenger hunt card around the kid’s neck on trails.' },
+      { cat: 'outdoor', name: '16. Wooden Magnifying Glass & Mini Compass', cost: '$1.20–$2.80', retail: '$12–$16', note: 'Branded explorer tools kids actually use during outdoor hunts.' },
+      { cat: 'keepsake', name: '17. Printed 30-Species Wildlife Facts Book', cost: '$1.00–$2.20', retail: '$12–$16', note: 'Turns our 30 in-game Fun Facts & 8 habitats into a glossy mini guide.' },
+      { cat: 'keepsake', name: '18. Non-Toxic Wildlife Temporary Tattoos', cost: '$0.15–$0.40', retail: '$5–$7', note: 'Frogs, butterflies, foxes & owls — instant camp & party hit.' },
+      { cat: 'keepsake', name: '19. 3D Soft-PVC Wildlife Fridge Magnets', cost: '$0.40–$0.90', retail: '$6–$8', note: 'Collectible species magnets for zoo & nature center gift shops.' },
+      { cat: 'keepsake', name: '20. Acrylic Bookmarks / 60-Pc Habitat Puzzles', cost: '$0.60–$2.50', retail: '$8–$16', note: 'High-margin gift shop souvenirs featuring our 8 wildlife habitats.' }
+    ];
+
+    function renderMerchCatalog(filter) {
+      const grid = document.getElementById('merchCatalogGrid');
+      if (!grid) return;
+      const items = filter === 'all' ? MERCH_CATALOG : MERCH_CATALOG.filter(i => i.cat === filter);
+      grid.innerHTML = items.map(i => `
+        <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)] flex flex-col justify-between gap-1">
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-bold text-[var(--foreground)]">${i.name}</span>
+            <span class="font-mono text-[11px] text-emerald-600 dark:text-emerald-400 shrink-0">${i.cost} → ${i.retail}</span>
+          </div>
+          <p class="text-[var(--muted-foreground)] leading-snug">${i.note}</p>
+        </div>
+      `).join('');
+      document.querySelectorAll('.merch-filter').forEach((btn, idx) => {
+        const keys = ['all', 'wear', 'stationery', 'outdoor', 'keepsake'];
+        const active = keys[idx] === filter;
+        btn.className = `merch-filter px-2.5 py-1 rounded-lg border cursor-pointer ${
+          active ? 'border-emerald-600 bg-emerald-600 text-white font-semibold' : 'border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)]'
+        }`;
+      });
+    }
+
+    selectMode('LEAN');
+    recalcRevenue();
+    renderMerchCatalog('all');
+    updateDeck();
+  </script>
+</body>
+</html>

@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Make a Mandala — Digital Party Kits &amp; Revenue Strategy</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .slide-fade {
+      animation: fadeSlide 0.28s ease-out;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-scroll::-webkit-scrollbar { height: 4px; }
+    .nav-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+    /* Comfortable presentation typography */
+    body { font-size: 16px; }
+    .slide p, .slide li, .slide td, .slide th, .slide label, #pipelineDetail div.space-y-1 > div {
+      font-size: 0.95rem !important;
+      line-height: 1.6 !important;
+    }
+    .slide .text-sm.font-bold, .slide .font-bold.text-sm {
+      font-size: 1.05rem !important;
+    }
+    #merchCatalogGrid p { font-size: 0.875rem !important; line-height: 1.5 !important; }
+    #merchCatalogGrid span.font-bold { font-size: 0.925rem !important; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 space-y-5 min-w-0">
+
+    <!-- Top Presentation Bar -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center font-bold text-base shrink-0">
+          M
+        </div>
+        <div class="min-w-0">
+          <div class="text-sm font-bold tracking-tight truncate">Make a Mandala — Digital Party Kits</div>
+          <div class="text-xs text-[var(--muted-foreground)] truncate">Strategic Feasibility, Technical Architecture &amp; Revenue Study</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="toggleViewBtn" onclick="toggleViewMode()" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition cursor-pointer">
+          View All Slides
+        </button>
+        <div id="deckControls" class="flex items-center gap-1.5">
+          <button onclick="prevSlide()" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-semibold hover:opacity-85 transition cursor-pointer" aria-label="Previous slide">
+            ← Prev
+          </button>
+          <span id="slideCounter" class="px-2.5 py-1 text-xs font-mono tabular-nums text-[var(--muted-foreground)]">1 / 9</span>
+          <button onclick="nextSlide()" class="px-2.5 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer" aria-label="Next slide">
+            Next →
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide Navigation Pills + Progress -->
+    <div id="navStrip" class="space-y-2">
+      <div class="w-full h-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div id="progressBar" class="h-full bg-amber-600 transition-all duration-300" style="width: 12.5%"></div>
+      </div>
+      <nav id="slideTabs" class="nav-scroll flex items-center gap-1.5 overflow-x-auto pb-1 text-xs"></nav>
+    </div>
+
+    <!-- Slides Container -->
+    <main id="slidesContainer" class="space-y-6">
+
+      <!-- SLIDE 1: HERO & EXECUTIVE VERDICT -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="1. Vision & Verdict">
+        <div class="relative">
+          <img src="./hero_nature_mandala_party_1798515497846.jpg" alt="Kids collecting real nature items bridging into a digital mandala" class="w-full aspect-[16/9] max-h-[440px] object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent flex flex-col justify-end p-5 sm:p-7">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-amber-500/95 text-white text-xs font-semibold mb-2">
+              VERDICT: LEAD WITH CYPRUS WORKSHOPS &amp; B2B · DE-PRIORITIZE B2C KITS
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
+              Make a Mandala Workshop &amp; Party Kits
+            </h1>
+            <p class="text-sm text-white/90 mt-1 max-w-2xl">
+              Why the real revenue opportunity is <strong>Cyprus Studio Workshops</strong> and <strong>B2B Institutional Licenses</strong> (schools, botanical gardens, museums) — not standalone $24 home birthday kits.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Existing Asset Leverage</div>
+              <div class="text-2xl font-extrabold mt-1">65 3D Items</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Already modeled across 4 biomes + 63 educational Nature Facts (ready-made B2B curriculum hook) &amp; Co-Play.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Phase 0 Pilot Effort</div>
+              <div class="text-2xl font-extrabold mt-1">1–2 Days</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Validate in-person in Cyprus first with a simple admin backpack command before writing Shopify/AI automation.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Target Ticket Size</div>
+              <div class="text-2xl font-extrabold mt-1">$150–$300</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">B2B workshop licenses &amp; hosted Cyprus events deliver 6–12× the revenue per sale vs. one-off B2C kits.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] flex flex-col sm:flex-row gap-3 items-start sm:items-center justify-between">
+            <div class="space-y-1">
+              <div class="text-sm font-bold">Core Strategic Recommendation</div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+                <strong>Skip custom 3D generation</strong> and <strong>do not bet on paid B2C birthday kits</strong> (high tech-support friction for parents + high ad CAC on a $24 one-off purchase). Instead, validate with <strong>paid Cyprus studio workshops</strong> first, then build a lean <strong>B2B Workshop Portal</strong> for schools, botanical gardens, museums, and summer camps — keeping self-hosted B2C kits purely as a zero-ad organic add-on.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PHOTO-TO-STAMP PIPELINE -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="2. Photo-to-Stamp">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Area 1 · Personalized Stamp Collection</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Bringing Real-World Nature Into the Game</h2>
+            </div>
+            <div class="inline-flex rounded-xl border border-[var(--border)] bg-[var(--background)] p-1 text-xs">
+              <button id="btnOptA" onclick="selectPipeline('A')" class="px-3 py-1.5 rounded-lg font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition">Option A: Match Existing (MVP)</button>
+              <button id="btnOptB" onclick="selectPipeline('B')" class="px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition">Option B: Custom 3D Stamps</button>
+            </div>
+          </div>
+
+          <img src="./photo_to_stamp_pipeline_1798515511537.jpg" alt="Smartphone photo matching real nature objects to 3D mandala stamps" class="w-full h-auto max-h-[460px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <!-- Interactive Comparison Panel -->
+          <div id="pipelineDetail" class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-3"></div>
+
+          <!-- Technical Flow Diagram -->
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-[var(--primary)]">Step 1 · Snap</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Kids/parents take 5–15 photos during the outdoor walk (or tap a visual checklist if offline).</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-[var(--primary)]">Step 2 · Identify</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Vision API (Gemini Flash) maps each photo to our 65 existing 3D items in ~1.5 sec (&lt;$0.002/photo).</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-[var(--primary)]">Step 3 · Sync</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Web portal saves the matched item list under a 6-digit <code>PartyCode</code> via Roblox Open Cloud DataStore API.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-[var(--primary)]">Step 4 · Create</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Guests enter the code in Roblox → backpacks auto-fill with their real-world finds instantly!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: BACKPACK VS IN-WORLD & PRIVATE PARTY TECH -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="3. Private Session">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Area 2 · Private Party Experience</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Session Architecture, Backpack Delivery &amp; Co-Play</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-[var(--primary)] space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold">Pre-Populated Backpacks</span>
+              <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">Recommended</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              Matches Kimberly's instinct 100%: kids already did the physical treasure hunt outdoors. Making them re-collect digitally adds friction and wastes party time.
+            </p>
+            <ul class="text-xs space-y-1.5 text-[var(--foreground)] pt-1">
+              <li>• Grants generous quantities (e.g., 16× of each matched find) via existing <code>DataService:AddItem</code>.</li>
+              <li>• Unlocks all 4 rings + expanded slots during the party session so kids never hit paywalls.</li>
+              <li>• Optional "Bonus Meadow Walk" remains open if kids want extra items.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold">In-World Spawning</span>
+              <span class="px-2 py-0.5 rounded-full text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)]">Skip for MVP</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              Placing custom-matched items around the map duplicates the outdoor activity and requires modifying <code>SpawnService</code> per private server.
+            </p>
+            <ul class="text-xs space-y-1.5 text-[var(--muted-foreground)] pt-1">
+              <li>• Younger party guests (ages 6–9) can get lost navigating 3D terrain before even reaching their plot.</li>
+              <li>• Harder to guarantee every guest gets the same group collection.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Private Server & Host Controls -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="font-bold text-sm">Private Session Mechanics</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Use <code>TeleportService:ReserveServer</code> triggered by a 6-character <strong>Party Code</strong> (e.g., <code>PINE-42</code>). Every guest joins the main game, taps <em>"Join Party"</em>, enters the code, and teleports into the isolated private party server — no Roblox Private Server subscription required!
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="font-bold text-sm">Leveraging Existing Co-Play</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Our existing <code>CoPlaySessionManager</code> already supports multi-player plot collaboration! Guests can each build their own mandala on adjacent plots <strong>or</strong> team up for a giant <em>"Birthday Group Mandala"</em> together.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="font-bold text-sm">Minimal Host Controls</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Keep host tools dead simple in a small in-game drawer: <strong>Lock/Unlock Room</strong>, <strong>Sync New Photos</strong> (refreshes backpacks), <strong>Start 15-min Timer</strong>, and <strong>Group Gallery Reveal</strong> (snapshots all party mandalas to the web portal).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: PRINTABLES, COLORING PAGES & MODERATION -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="4. Kit & Coloring">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Deliverables &amp; Compliance</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Downloadable Kit, Coloring Pages &amp; Image Moderation</h2>
+          </div>
+
+          <img src="./party_kit_printables_mockup_1798515501669.jpg" alt="Make a Mandala Printable Party Kit Mockup" class="w-full h-auto max-h-[460px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+              <div class="text-sm font-bold">Coloring Page Export: Own Tool vs. ColorBliss</div>
+              <div class="p-2.5 rounded-lg border border-[var(--primary)] bg-[var(--card)]">
+                <div class="font-bold text-[var(--primary)]">Winner: Reuse Our Existing SVG Coloring Pipeline</div>
+                <p class="text-[var(--muted-foreground)] mt-1 leading-relaxed">
+                  We <strong>already built</strong> <code>ColoringPageService.lua</code> + the Vercel SVG renderer (<code>make-a-mandala.vercel.app</code>). Vector SVG mandalas produce crisp, clean line-art coloring pages at <strong>$0/page</strong>, 100% Goode Goode branded, with zero third-party API dependency.
+                </p>
+              </div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                <strong>Important Roblox Rule:</strong> Never send under-13 players to external URLs inside Roblox. Instead, finished party mandalas auto-appear in the <strong>Host's Web Party Portal</strong> (accessed by the parent on goodegoode.com), where the parent downloads every kid's finished mandala + printable coloring PDF in 1 click!
+              </p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+              <div class="text-sm font-bold">Image Moderation &amp; Turnaround Time</div>
+              <div class="space-y-2">
+                <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+                  <div class="font-bold">Option A (Match Existing Assets): <span class="text-emerald-600 dark:text-emerald-400">~2 Seconds, Zero Roblox Moderation</span></div>
+                  <p class="text-[var(--muted-foreground)] mt-0.5">
+                    Photos never enter Roblox! They are analyzed on our web backend to extract item IDs (e.g., <code>SM_Pinecone_01</code>) and immediately discarded after matching. No PII, no child photos stored, no Roblox asset moderation queue.
+                  </p>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+                  <div class="font-bold">Option B (Custom 3D/Decal Uploads): <span class="text-amber-600 dark:text-amber-400">15 min – 24 hrs (Unpredictable)</span></div>
+                  <p class="text-[var(--muted-foreground)] mt-0.5">
+                    Uploading user photos/meshes to Roblox requires Open Cloud Asset moderation + risks false rejections + triggers <code>IsContentSharingAllowed</code> compliance headaches. Kills the "walk → instant play" magic.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: HONEST PUSHBACK — WHY B2C STRUGGLES & WHY B2B + CYPRUS WIN -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="5. B2C Pushback">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Candid Assessment · Why B2C Birthday Kits Struggle</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">The 3 Structural Flaws of B2C Kits — And Why Studio + B2B Win</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            You asked for honest pushback on product/market fit. While the <em>Screen Time to Green Time</em> concept is genuinely strong, selling it primarily as a $24 home birthday kit has major commercial friction:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">1. Parent Tech-Support Wall</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Getting 8–10 kids (ages 6–10) at a home party to bring tablets, have Roblox installed, remember passwords, and type a private room code turns a fun birthday into IT support. Parents pay to <em>remove</em> stress, not add it.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">2. Broken Paid-Ad Economics</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Birthday kits are a <strong>one-off annual purchase</strong>. Paying $15–$30 in Instagram/Pinterest ads to acquire a $24 customer leaves near-zero profit unless you already have massive free organic traffic.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">3. Narrow Guest Overlap</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Requires the birthday child <em>and</em> nearly every invited friend to own a Roblox-ready device and enjoy calm nature crafting — a small slice of home birthday buyers. (Plus custom 3D-from-photo is a moderation/cost trap.)
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-emerald-500/50 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">Why Cyprus Studio Workshops Win Immediately</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold">High Margin</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              <strong>Zero device chaos:</strong> Kimberly controls the space, facilitator flow, and studio tablets/accounts. 10 kids × €30 = <strong>€300+ per afternoon</strong>, generates real marketing video/photos, and validates the UX before building any web automation.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-[var(--primary)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">Why B2B (Schools, Gardens, Museums) Scales</span>
+              <span class="px-2 py-0.5 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Repeatable</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Botanical gardens, nature centers, museums, and eco-schools <strong>already have</strong> outdoor grounds, classroom iPads, a facilitator, educational budgets, and recurring groups every semester — paying <strong>$149–$299 per institutional license</strong> (6–12× a B2C kit).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: INTERACTIVE REVENUE & UNIT ECONOMICS SIMULATOR -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="6. Revenue Model">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Area 3 · B2B &amp; Studio-First Revenue Model</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Interactive Revenue Simulator (Studio + B2B Core, B2C Organic)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">Default scenario reflects our realistic recommendation: hosted Cyprus workshops + B2B institutional licenses driving 90%+ of revenue, with B2C kits as a low-volume organic add-on.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <!-- Sliders -->
+          <div class="lg:col-span-6 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-4 text-xs">
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bVolume">B2B School / Garden / Museum Licenses / mo</label>
+                <span id="b2bVolumeVal" class="font-mono text-[var(--primary)]">6 orgs</span>
+              </div>
+              <input id="b2bVolume" type="range" min="0" max="40" step="1" value="6" oninput="recalcRevenue()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bPrice">B2B Institutional Workshop License Price</label>
+                <span id="b2bPriceVal" class="font-mono text-[var(--primary)]">$179</span>
+              </div>
+              <input id="b2bPrice" type="range" min="79" max="349" step="10" value="179" oninput="recalcRevenue()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="cyprusEvents">Hosted Cyprus Studio Workshops / mo ($300 net)</label>
+                <span id="cyprusEventsVal" class="font-mono text-[var(--primary)]">4 events</span>
+              </div>
+              <input id="cyprusEvents" type="range" min="0" max="12" step="1" value="4" oninput="recalcRevenue()" class="w-full accent-[var(--primary)]" />
+            </div>
+
+            <div class="pt-2 border-t border-[var(--border)] space-y-3">
+              <div class="text-[11px] uppercase tracking-wider font-semibold text-[var(--muted-foreground)]">Optional Organic Add-On (Zero Ad Spend)</div>
+              <div class="space-y-1">
+                <div class="flex justify-between font-semibold">
+                  <label for="b2cVolume">Organic B2C Digital Party Kits / mo</label>
+                  <span id="b2cVolumeVal" class="font-mono text-[var(--muted-foreground)]">5 kits</span>
+                </div>
+                <input id="b2cVolume" type="range" min="0" max="100" step="5" value="5" oninput="recalcRevenue()" class="w-full accent-[var(--primary)]" />
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex justify-between font-semibold">
+                  <label for="b2cPrice">B2C Digital Party Kit Price</label>
+                  <span id="b2cPriceVal" class="font-mono text-[var(--muted-foreground)]">$24</span>
+                </div>
+                <input id="b2cPrice" type="range" min="12" max="49" step="1" value="24" oninput="recalcRevenue()" class="w-full accent-[var(--primary)]" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Live KPI Readout -->
+          <div class="lg:col-span-6 space-y-3">
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Monthly Gross Revenue</div>
+                <div id="monthlyRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums">$2,394</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Annualized Run-Rate</div>
+                <div id="annualRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums text-[var(--primary)]">$28,728</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Est. Monthly Infra + AI Cost</div>
+                <div id="monthlyCost" class="text-xl font-bold mt-1 font-mono tabular-nums">$22</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">B2B + Studio Share</div>
+                <div id="grossMargin" class="text-xl font-bold mt-1 font-mono tabular-nums text-emerald-600 dark:text-emerald-400">95.0%</div>
+              </div>
+            </div>
+
+            <!-- Stacked Bar Breakdown -->
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2 text-xs">
+              <div class="font-semibold">Revenue Mix Breakdown</div>
+              <div class="w-full h-4 rounded-full overflow-hidden flex bg-[var(--card)] border border-[var(--border)]">
+                <div id="barB2B" class="h-full bg-amber-500 transition-all duration-300" style="width: 45%"></div>
+                <div id="barCyprus" class="h-full bg-sky-500 transition-all duration-300" style="width: 50%"></div>
+                <div id="barB2C" class="h-full bg-emerald-500 transition-all duration-300" style="width: 5%"></div>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2 text-[var(--muted-foreground)] pt-1">
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-500 mr-1"></span>B2B Orgs: <strong id="revB2B" class="text-[var(--foreground)]">$1,074</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-sky-500 mr-1"></span>Cyprus Studio: <strong id="revCyprus" class="text-[var(--foreground)]">$1,200</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 mr-1"></span>Organic B2C: <strong id="revB2C" class="text-[var(--foreground)]">$120</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: LEAN MVP ROADMAP & EFFORT -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="7. MVP Roadmap">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Execution Plan · Validate Before Coding</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">3-Phase Studio &amp; B2B-First Roadmap</h2>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3 font-semibold">Phase</th>
+                <th class="py-2.5 px-3 font-semibold">Deliverables</th>
+                <th class="py-2.5 px-3 font-semibold">Dev Effort</th>
+                <th class="py-2.5 pl-3 font-semibold">Ongoing Cost</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-emerald-600 dark:text-emerald-400">Phase 0<br/><span class="font-normal text-[var(--muted-foreground)]">Cyprus Studio Pilot</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Printable PDF kit (treasure hunt checklist, Nature Facts sheet, awards). Run 2–3 paid workshops in Cyprus using a simple admin command to pre-fill studio tablets' backpacks. Capture video testimonials.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">1–2 Days</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">$0 / mo</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-[var(--primary)]">Phase 1<br/><span class="font-normal text-[var(--muted-foreground)]">B2B Workshop Portal</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Facilitator web portal (Vision AI photo-to-65-assets matcher + checklist fallback), Open Cloud DataStore sync, 30-seat Roblox <code>PartyCode</code> private room, auto-filled backpacks, and 1-click printable SVG coloring page pack for teachers/educators.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">2 Weeks</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">$5–$25 / mo<br/><span class="text-[var(--muted-foreground)]">(Vercel + Gemini)</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Phase 2<br/><span class="font-normal text-[var(--muted-foreground)]">Organic B2C &amp; Print</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Expose the exact same portal as a $24 self-hosted Birthday Kit on goodegoode.com / Etsy (zero paid ads — pure organic upside), plus optional print-on-demand mandala posters/coloring books.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">3–4 Days</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">Print-on-demand<br/><span class="text-[var(--muted-foreground)]">(zero inventory)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs space-y-1">
+          <div class="font-bold">Zero Wasted Engineering Rule</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            Do <strong>not</strong> build Phase 1 until Phase 0 (2 paid Cyprus workshops + 5–10 B2B outreach calls to botanical gardens/schools) proves people happily pay for the experience. Once validated, Phase 1 runs self-serve with virtually zero team involvement.
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: PHYSICAL MERCH UPSELL — NATURE & ANIMAL BACKPACK CHARMS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="8. Merch (China)">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Future Physical Upsell · Direct China Sourcing Advantage</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Collectible Nature &amp; Animal Backpack Charms</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">75–85% Retail Margin</span>
+          </div>
+
+          <img src="./nature_backpack_charms_merch_1798518036736.jpg" alt="Make a Mandala plush animal and 3D PVC botanical backpack charms" class="w-full h-auto max-h-[480px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">3D Soft-PVC Plant Charms</div>
+              <div class="font-mono text-[var(--primary)] font-semibold">~$0.70–$1.50 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Acorns, mushrooms, daisies, pinecones. Low MOQ (100–300 pcs), mold ~$80–$150. Ideal as included workshop favors or 8-pack party bundles ($49–$59).
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">Mini Plush Animal Charms</div>
+              <div class="font-mono text-[var(--primary)] font-semibold">~$2.00–$3.50 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Pip &amp; woodland animals as fuzzy backpack charms (massive kid/tween trend). MOQ 300–500 pcs; retails for <strong>$12–$18</strong> in Cyprus &amp; museum gift shops.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">"Phygital" In-Game Hook</div>
+              <div class="font-mono text-emerald-600 dark:text-emerald-400 font-semibold">Physical → Roblox Loop</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Each hang-tag includes a code unlocking that matching companion/item or special mandala background in-game — turning every school backpack into organic word-of-mouth.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold">Why Direct China Sourcing Changes the Math</div>
+              <p class="text-[var(--muted-foreground)] mt-1 leading-relaxed">
+                With Eddie based in China, we can work directly with Yiwu / Dongguan / Shenzhen factories, inspect physical samples in person in days (no middlemen), and ship <strong>single consolidated cartons</strong> straight to the Cyprus studio or B2B museum/botanical garden gift shops — skipping expensive 1-by-1 international shipping.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[var(--background)] border border-amber-500/35">
+              <div class="font-bold text-amber-600 dark:text-amber-400">Key Compliance &amp; Inventory Guardrails</div>
+              <p class="text-[var(--muted-foreground)] mt-1 leading-relaxed">
+                <strong>Start with only 1–2 hero SKUs</strong> (e.g., 1 plush mascot + 1 PVC acorn/flower). Kids' plush/charms sold in EU/Cyprus &amp; US require child-safety lab testing (<strong>CE / EN71</strong> &amp; <strong>CPSIA</strong>, ~$400–$700 per SKU), so keep the initial line tight and validate sell-through in Cyprus first.
+              </p>
+            </div>
+          </div>
+
+          <!-- Optional 20-Product Merch Catalog -->
+          <details open class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 text-xs">
+            <summary class="font-bold text-sm cursor-pointer select-none flex items-center justify-between">
+              <span>Optional Expansion Catalog: 20 China-Sourced Merch Ideas (Beyond Keychains)</span>
+              <span class="text-xs font-normal text-[var(--primary)]">Click to toggle ▾</span>
+            </summary>
+            <div class="mt-3 space-y-3">
+              <img src="./mandala_merch_collection_1798521407739.jpg" alt="Make a Mandala full botanical merchandise collection flat-lay" class="w-full h-auto max-h-[480px] object-contain bg-[var(--card)] rounded-xl border border-[var(--border)]" />
+              <div class="flex flex-wrap gap-1.5" id="merchFilters">
+                <button onclick="renderMerchCatalog('all')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold cursor-pointer">All (20)</button>
+                <button onclick="renderMerchCatalog('wear')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Wearables &amp; Hair (5)</button>
+                <button onclick="renderMerchCatalog('stationery')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Notebooks &amp; Art (6)</button>
+                <button onclick="renderMerchCatalog('outdoor')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Outdoor &amp; Walk (5)</button>
+                <button onclick="renderMerchCatalog('keepsake')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Party &amp; Keepsakes (4)</button>
+              </div>
+              <div id="merchCatalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: FINAL RECOMMENDATION & NEXT STEPS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="9. Decision">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Executive Summary</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Recommended Decision &amp; Immediate Next Steps</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-bold flex items-center justify-center">1</div>
+            <div class="font-bold text-sm pt-1">Pivot Focus to Studio + B2B</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Treat home B2C birthday kits as a secondary organic add-on, not the core revenue bet. Lead with <strong>Cyprus hosted workshops</strong> and <strong>$149–$299 B2B licenses</strong> for schools, botanical gardens, and museums.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-bold flex items-center justify-center">2</div>
+            <div class="font-bold text-sm pt-1">Run 2 Paid Cyprus Pilots First</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Build only a 1-day admin helper command to fill backpacks for studio tablets. Run 2 real workshops in Cyprus to test the walk → mandala → coloring page loop and record promo video.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-bold flex items-center justify-center">3</div>
+            <div class="font-bold text-sm pt-1">Build Lean B2B Portal Once Validated</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Match walk photos to our <strong>65 existing 3D assets</strong> (never custom 3D uploads), reuse our existing <strong>SVG Coloring Page</strong> tool, and package our <strong>63 Nature Facts</strong> as ready-to-teach B2B curriculum sheets.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl border border-[var(--primary)] bg-[var(--background)] text-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-sm">Bottom Line for Make a Mandala vs. Cloud 9 Party Kits</div>
+            <p class="text-[var(--muted-foreground)] mt-0.5 leading-relaxed">
+              <strong>Make a Mandala is a much stronger B2B &amp; workshop product</strong> than Cloud 9: the physical nature treasure hunt + 63 built-in Nature Facts give botanical gardens, museums, and schools a concrete educational story they actually have budget for — while completely avoiding Cloud 9's freehand-drawing <code>IsContentSharingAllowed</code> moderation headaches.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let currentSlide = 0;
+    let showAll = false;
+
+    const pipelineData = {
+      A: {
+        badge: 'RECOMMENDED FOR MVP · ~2 SEC TURNAROUND',
+        badgeClass: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400',
+        title: 'Option A: AI Photo-Matching to Our 65 Existing 3D Nature Assets',
+        summary: 'Parents/kids upload 5–15 photos from their walk. A lightweight Vision model (Gemini Flash) identifies each find ("pinecone", "daisy", "oak leaf", "seashell") and maps it to the closest existing 3D model in Make a Mandala.',
+        pros: [
+          'Instant turnaround (~1–2 seconds per photo) — kids start creating immediately after the walk.',
+          'Zero Roblox moderation queue & zero IsContentSharingAllowed risk (no user images ever enter Roblox).',
+          'Ultra-low cost: <$0.05 per party in API fees; 100% cohesive art style across every mandala.',
+          'Graceful fallback: includes a tap-to-pick visual checklist if the park has weak mobile signal.'
+        ],
+        cons: [
+          'Unusual local plants map to their "closest nature cousin" (e.g., Mediterranean olive leaf → Green Leaf) — easy to frame playfully in the kit copy.'
+        ]
+      },
+      B: {
+        badge: 'NOT RECOMMENDED FOR MVP · HIGH RISK',
+        badgeClass: 'bg-red-500/15 text-red-600 dark:text-red-400',
+        title: 'Option B: Auto-Generating Custom 3D Stamps From User Photos',
+        summary: 'Uses image-to-3D AI (Meshy/Tripo/Rodin) to generate a new 3D mesh per photo, then uploads each mesh to Roblox via Open Cloud API.',
+        pros: [
+          'Exact 1-to-1 custom object look in theory — compelling long-term "wow" factor for a future Phase 3.'
+        ],
+        cons: [
+          'Roblox asset moderation takes 15 minutes to 24 hours — breaks same-day birthday parties.',
+          'AI 3D meshes from messy kid phone photos frequently produce broken geometry/textures.',
+          'High variable cost ($0.20–$0.50/item) + complex Open Cloud asset upload & failure handling.',
+          'Triggers strict Roblox UGC/content-sharing moderation and child-photo privacy liabilities.'
+        ]
+      }
+    };
+
+    function renderTabs() {
+      const container = document.getElementById('slideTabs');
+      container.innerHTML = '';
+      slides.forEach((s, idx) => {
+        const btn = document.createElement('button');
+        const active = !showAll && idx === currentSlide;
+        btn.className = `px-2.5 py-1.5 rounded-lg whitespace-nowrap font-medium transition cursor-pointer border ${
+          active
+            ? 'bg-amber-600 text-white border-amber-600'
+            : 'bg-[var(--card)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'
+        }`;
+        btn.textContent = s.dataset.title;
+        btn.onclick = () => {
+          if (showAll) toggleViewMode();
+          goToSlide(idx);
+        };
+        container.appendChild(btn);
+      });
+    }
+
+    function updateDeck() {
+      slides.forEach((s, idx) => {
+        if (showAll) {
+          s.style.display = 'block';
+          s.classList.remove('slide-fade');
+        } else {
+          s.style.display = idx === currentSlide ? 'block' : 'none';
+          if (idx === currentSlide) {
+            s.classList.remove('slide-fade');
+            void s.offsetWidth;
+            s.classList.add('slide-fade');
+          }
+        }
+      });
+      document.getElementById('slideCounter').textContent = `${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('progressBar').style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
+      document.getElementById('deckControls').style.display = showAll ? 'none' : 'flex';
+      document.getElementById('toggleViewBtn').textContent = showAll ? 'Slide Deck Mode' : 'View All Slides';
+      renderTabs();
+    }
+
+    function goToSlide(idx) {
+      currentSlide = Math.max(0, Math.min(slides.length - 1, idx));
+      updateDeck();
+    }
+    function nextSlide() { goToSlide((currentSlide + 1) % slides.length); }
+    function prevSlide() { goToSlide((currentSlide - 1 + slides.length) % slides.length); }
+    function toggleViewMode() {
+      showAll = !showAll;
+      updateDeck();
+    }
+
+    function selectPipeline(key) {
+      const d = pipelineData[key];
+      const btnA = document.getElementById('btnOptA');
+      const btnB = document.getElementById('btnOptB');
+      if (key === 'A') {
+        btnA.className = 'px-3 py-1.5 rounded-lg font-semibold bg-amber-600 text-white cursor-pointer transition';
+        btnB.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      } else {
+        btnB.className = 'px-3 py-1.5 rounded-lg font-semibold bg-amber-600 text-white cursor-pointer transition';
+        btnA.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      }
+      document.getElementById('pipelineDetail').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-sm font-bold">${d.title}</div>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${d.badgeClass}">${d.badge}</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${d.summary}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-1">
+          <div class="space-y-1">
+            <div class="font-semibold text-emerald-600 dark:text-emerald-400">Strengths</div>
+            ${d.pros.map(p => `<div class="text-[var(--foreground)]">✓ ${p}</div>`).join('')}
+          </div>
+          <div class="space-y-1">
+            <div class="font-semibold text-amber-600 dark:text-amber-400">Trade-offs / Risks</div>
+            ${d.cons.map(c => `<div class="text-[var(--muted-foreground)]">• ${c}</div>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function recalcRevenue() {
+      const b2cVol = Number(document.getElementById('b2cVolume').value);
+      const b2cPrice = Number(document.getElementById('b2cPrice').value);
+      const b2bVol = Number(document.getElementById('b2bVolume').value);
+      const b2bPrice = Number(document.getElementById('b2bPrice').value);
+      const cyprusVol = Number(document.getElementById('cyprusEvents').value);
+
+      const revB2C = b2cVol * b2cPrice;
+      const revB2B = b2bVol * b2bPrice;
+      const revCyprus = cyprusVol * 300; // Est. $300 net per hosted Cyprus workshop (~10 kids x $30)
+      const totalMonthly = revB2C + revB2B + revCyprus;
+      const totalAnnual = totalMonthly * 12;
+
+      // Variable cost: ~$0.08 AI/hosting per digital kit + $20/mo fixed Vercel base
+      const monthlyCost = (totalMonthly > 0 ? 20 : 0) + Math.round((b2cVol + b2bVol * 2 + cyprusVol) * 0.10);
+      const b2bStudioShare = totalMonthly > 0 ? (((revB2B + revCyprus) / totalMonthly) * 100) : 0;
+
+      document.getElementById('b2cVolumeVal').textContent = `${b2cVol} kits`;
+      document.getElementById('b2cPriceVal').textContent = `$${b2cPrice}`;
+      document.getElementById('b2bVolumeVal').textContent = `${b2bVol} orgs`;
+      document.getElementById('b2bPriceVal').textContent = `$${b2bPrice}`;
+      document.getElementById('cyprusEventsVal').textContent = `${cyprusVol} events`;
+
+      document.getElementById('monthlyRev').textContent = `$${totalMonthly.toLocaleString()}`;
+      document.getElementById('annualRev').textContent = `$${totalAnnual.toLocaleString()}`;
+      document.getElementById('monthlyCost').textContent = `$${monthlyCost.toLocaleString()}`;
+      document.getElementById('grossMargin').textContent = `${b2bStudioShare.toFixed(1)}%`;
+
+      document.getElementById('revB2C').textContent = `$${revB2C.toLocaleString()}`;
+      document.getElementById('revB2B').textContent = `$${revB2B.toLocaleString()}`;
+      document.getElementById('revCyprus').textContent = `$${revCyprus.toLocaleString()}`;
+
+      const safeTotal = totalMonthly || 1;
+      document.getElementById('barB2C').style.width = `${(revB2C / safeTotal) * 100}%`;
+      document.getElementById('barB2B').style.width = `${(revB2B / safeTotal) * 100}%`;
+      document.getElementById('barCyprus').style.width = `${(revCyprus / safeTotal) * 100}%`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (showAll) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    const MERCH_CATALOG = [
+      { cat: 'wear', name: '1. Acrylic / Resin Hair Clips (Pair)', cost: '$0.35–$0.80', retail: '$7–$10', note: 'Pressed-flower, butterfly & leaf hair pins — huge hit with girls 5–12.' },
+      { cat: 'wear', name: '2. 3D Soft-PVC Shoe Charms (5-Pack)', cost: '$0.25–$0.55/pc', retail: '$12–$15', note: 'Crocs/Jibbitz-style acorns, daisies, mushrooms & pinecones.' },
+      { cat: 'wear', name: '3. Hard Enamel Lapel & Bag Pins', cost: '$0.70–$1.40', retail: '$10–$12', note: 'Collector botanical mandala crests — museum gift shop bestseller.' },
+      { cat: 'wear', name: '4. Embroidered Iron-On / Velcro Patches', cost: '$0.35–$0.80', retail: '$5–$7', note: 'Flat shipping, zero choking-hazard rules; meadow/forest/beach badges.' },
+      { cat: 'wear', name: '5. Woven / Silicone Wristbands', cost: '$0.20–$0.50', retail: '$4–$6', note: '"Nature Artist" workshop wristbands included in every studio ticket.' },
+      { cat: 'stationery', name: '6. Spiral Nature Sketchbooks / Notebooks', cost: '$1.20–$2.50', retail: '$12–$16', note: 'Botanical mandala cover with dotted/blank pages for pressing leaves.' },
+      { cat: 'stationery', name: '7. Waterproof Vinyl Sticker Packs (15 pcs)', cost: '$0.30–$0.70', retail: '$6–$9', note: 'Lowest-risk SKU for water bottles, tablets, and notebooks.' },
+      { cat: 'stationery', name: '8. Botanical Washi Tape Set (3 Rolls)', cost: '$0.40–$0.80/roll', retail: '$9–$12', note: 'Leaf, flower & mandala border tape for kids’ scrapbooks & crafts.' },
+      { cat: 'stationery', name: '9. Zippered Canvas Pencil Cases', cost: '$1.40–$2.80', retail: '$14–$18', note: 'Full-print botanical mandala pattern; great back-to-school upsell.' },
+      { cat: 'stationery', name: '10. Branded Colored Pencil Tin (12–24 pcs)', cost: '$1.80–$3.20', retail: '$15–$20', note: 'Pairs directly with our printable SVG mandala coloring pages.' },
+      { cat: 'stationery', name: '11. Real Wooden Botanical Stamp & Ink Kit', cost: '$1.50–$3.00', retail: '$15–$19', note: 'Physical leaf/acorn/flower rubber stamps to make paper mandalas.' },
+      { cat: 'outdoor', name: '12. Printed Canvas Nature-Walk Tote Bag', cost: '$1.20–$2.40', retail: '$15–$22', note: 'Used during the outdoor treasure hunt to carry leaves & pinecones.' },
+      { cat: 'outdoor', name: '13. Embroidered Kids’ Sun Bucket Hat', cost: '$2.20–$3.80', retail: '$18–$24', note: 'Ideal for sunny Cyprus outdoor walks & botanical garden gift shops.' },
+      { cat: 'outdoor', name: '14. Insulated Botanical Kids’ Water Bottle', cost: '$3.00–$5.00', retail: '$18–$25', note: 'High perceived value bundle item for camps & workshops.' },
+      { cat: 'outdoor', name: '15. Woven Lanyards & Activity Pass Holders', cost: '$0.40–$0.90', retail: '$6–$9', note: 'Holds the nature treasure-hunt checklist hands-free during walks.' },
+      { cat: 'outdoor', name: '16. Laser-Engraved Wooden Magnifying Glass', cost: '$1.20–$2.50', retail: '$10–$15', note: 'Kids inspect real flower petals, moss & pinecones up close.' },
+      { cat: 'keepsake', name: '17. Printed Mandala Coloring & Facts Book', cost: '$1.00–$2.20', retail: '$12–$16', note: '24–32 pages combining our mandalas + 63 built-in Nature Facts.' },
+      { cat: 'keepsake', name: '18. Non-Toxic Botanical Temporary Tattoos', cost: '$0.15–$0.40', retail: '$5–$7', note: 'Soy-ink leaves, butterflies & flowers — instant party favor hit.' },
+      { cat: 'keepsake', name: '19. 3D Soft-PVC Botanical Fridge Magnets', cost: '$0.40–$0.90', retail: '$6–$8', note: 'Parents use them on the fridge to hang their child’s printed mandala!' },
+      { cat: 'keepsake', name: '20. Acrylic Tassel Bookmarks / Mini Puzzles', cost: '$0.60–$2.50', retail: '$8–$16', note: '60-piece circular mandala mini puzzle or translucent flower bookmark.' }
+    ];
+
+    function renderMerchCatalog(filter) {
+      const grid = document.getElementById('merchCatalogGrid');
+      if (!grid) return;
+      const items = filter === 'all' ? MERCH_CATALOG : MERCH_CATALOG.filter(i => i.cat === filter);
+      grid.innerHTML = items.map(i => `
+        <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)] flex flex-col justify-between gap-1">
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-bold text-[var(--foreground)]">${i.name}</span>
+            <span class="font-mono text-[11px] text-emerald-600 dark:text-emerald-400 shrink-0">${i.cost} → ${i.retail}</span>
+          </div>
+          <p class="text-[var(--muted-foreground)] leading-snug">${i.note}</p>
+        </div>
+      `).join('');
+      document.querySelectorAll('.merch-filter').forEach((btn, idx) => {
+        const keys = ['all', 'wear', 'stationery', 'outdoor', 'keepsake'];
+        const active = keys[idx] === filter;
+        btn.className = `merch-filter px-2.5 py-1 rounded-lg border cursor-pointer ${
+          active ? 'border-amber-600 bg-amber-600 text-white font-semibold' : 'border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)]'
+        }`;
+      });
+    }
+
+    selectPipeline('A');
+    recalcRevenue();
+    renderMerchCatalog('all');
+    updateDeck();
+  </script>
+</body>
+</html>

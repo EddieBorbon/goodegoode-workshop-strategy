@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud 9 Quick Draw — Workshop &amp; Party Kits Strategy</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .slide-fade { animation: fadeSlide 0.28s ease-out; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-scroll::-webkit-scrollbar { height: 4px; }
+    .nav-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+    /* Comfortable presentation typography */
+    body { font-size: 16px; }
+    .slide p, .slide li, .slide td, .slide th, .slide label, #platformDetail div.space-y-1 > div {
+      font-size: 0.95rem !important;
+      line-height: 1.6 !important;
+    }
+    .slide .text-sm.font-bold, .slide .font-bold.text-sm {
+      font-size: 1.05rem !important;
+    }
+    #merchCatalogGrid p { font-size: 0.875rem !important; line-height: 1.5 !important; }
+    #merchCatalogGrid span.font-bold { font-size: 0.925rem !important; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 space-y-5 min-w-0">
+
+    <!-- Top Presentation Bar -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-sky-500 text-white flex items-center justify-center font-bold text-base shrink-0">
+          C9
+        </div>
+        <div class="min-w-0">
+          <div class="text-sm font-bold tracking-tight truncate">Cloud 9 Quick Draw — Workshop &amp; Party Kits</div>
+          <div class="text-xs text-[var(--muted-foreground)] truncate">Roblox vs. Standalone Browser App · Cyprus Studio &amp; B2B Strategy</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="toggleViewBtn" onclick="toggleViewMode()" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium hover:opacity-85 transition cursor-pointer">
+          View All Slides
+        </button>
+        <div id="deckControls" class="flex items-center gap-1.5">
+          <button onclick="prevSlide()" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-semibold hover:opacity-85 transition cursor-pointer">← Prev</button>
+          <span id="slideCounter" class="px-2.5 py-1 text-xs font-mono tabular-nums text-[var(--muted-foreground)]">1 / 9</span>
+          <button onclick="nextSlide()" class="px-2.5 py-1.5 rounded-lg bg-sky-500 text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer">Next →</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Progress & Tabs -->
+    <div id="navStrip" class="space-y-2">
+      <div class="w-full h-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+        <div id="progressBar" class="h-full bg-sky-500 transition-all duration-300" style="width: 11.1%"></div>
+      </div>
+      <nav id="slideTabs" class="nav-scroll flex items-center gap-1.5 overflow-x-auto pb-1 text-xs"></nav>
+    </div>
+
+    <main id="slidesContainer" class="space-y-6">
+
+      <!-- SLIDE 1: HERO & EXECUTIVE VERDICT -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="1. Vision & Verdict">
+        <div class="relative bg-gradient-to-br from-sky-500 via-sky-400 to-amber-300 p-6 sm:p-9 text-white overflow-hidden">
+          <svg class="absolute right-4 top-4 w-48 h-32 opacity-20 pointer-events-none" viewBox="0 0 220 120" fill="none">
+            <path d="M48 92h116a28 28 0 0 0 4-55.7A42 42 0 0 0 88 22a34 34 0 0 0-34 28A24 24 0 0 0 48 92Z" fill="white"/>
+            <circle cx="176" cy="24" r="14" fill="#FDE047"/>
+          </svg>
+          <div class="relative z-10 space-y-2 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/30 backdrop-blur-sm text-white text-xs font-semibold">
+              VERDICT: BUILD STANDALONE BROWSER APP (QR JOIN) · LEAD WITH CYPRUS &amp; B2B
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+              Cloud 9 Quick Draw — Private Workshop &amp; Party Kits
+            </h1>
+            <p class="text-sm text-white/95 leading-relaxed">
+              Do <strong>not</strong> run Cloud 9 parties inside Roblox. A lightweight, private <strong>browser web app (Jackbox / Kahoot style via QR code)</strong> eliminates Roblox age gates, <code>IsContentSharingAllowed</code> blocks, and photo moderation delays — unlocking Cyprus gallery exhibitions, museums, schools, and even adult team-building workshops.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Why Web Beats Roblox</div>
+              <div class="text-2xl font-extrabold mt-1">0 Friction</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Scan QR → type first name → draw on today's cloud photos. No Roblox accounts, no app installs, no age blocks.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Standalone Web MVP</div>
+              <div class="text-2xl font-extrabold mt-1">2–3 Weeks</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">2D HTML5 Canvas + Realtime rooms (PartyKit/Supabase) + 1-click printable art PDFs. Far simpler than 3D Roblox.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Target Ticket Size</div>
+              <div class="text-2xl font-extrabold mt-1">$150–$400</div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">Museum/gallery exhibitions, Cyprus workshops, school sessions, and corporate creative icebreakers.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs space-y-1">
+            <div class="font-bold text-sm">Strategic Bottom Line</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Unlike Make a Mandala (which needs Roblox's 3D world), Cloud 9's magic is <strong>2D drawing over real cloud photos + live voting</strong>. Putting that in a private browser session solves every single Roblox limitation in one stroke and opens up B2B venues (galleries, museums, schools, corporate events) that would never install Roblox.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: ROBLOX VS BROWSER COMPARISON -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="2. Roblox vs. Web">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Areas 1, 2 &amp; 3 · Platform Architecture</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Why Roblox Is a Trap for Cloud 9 Parties (And Browser Wins)</h2>
+          </div>
+          <div class="inline-flex rounded-xl border border-[var(--border)] bg-[var(--background)] p-1 text-xs">
+            <button id="btnWeb" onclick="selectPlatform('WEB')" class="px-3 py-1.5 rounded-lg font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer transition">Standalone Web App ✅</button>
+            <button id="btnRbx" onclick="selectPlatform('RBX')" class="px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition">Roblox Private Session ❌</button>
+          </div>
+        </div>
+
+        <div id="platformDetail" class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-3"></div>
+
+        <!-- Hard Pushback on Shared Party Accounts -->
+        <div class="p-4 rounded-xl border border-red-500/40 bg-red-500/5 text-xs space-y-1">
+          <div class="font-bold text-sm text-red-600 dark:text-red-400">Important Compliance Pushback: Do NOT Use Shared/Recycled Roblox Party Accounts</div>
+          <p class="text-[var(--muted-foreground)] leading-relaxed">
+            Creating a pool of Roblox accounts with shared usernames/logins and resetting them between parties <strong>violates Roblox Terms of Use</strong>, triggers automated 2FA/CAPTCHA security locks when kids log in from different IP addresses, and exposes Goode Goode to child-account privacy liability. The standalone QR-code web app removes the need for accounts altogether.
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: HOW THE QR-CODE BROWSER EXPERIENCE WORKS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="3. QR Web Flow">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Area 3 · Simplified Private Web Experience</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Jackbox-Style QR Flow: Cloud Spotting → Draw → Vote → Print</h2>
+          </div>
+
+          <img src="./cloud9_web_flow_1798518674548.jpg" alt="Cloud 9 browser QR code workshop flow from screen to tablets to printed art" class="w-full h-auto max-h-[460px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-sky-600 dark:text-sky-400">1. Upload Clouds</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Host uploads 3–9 real cloud photos taken outdoors directly in the browser (instant, 0 moderation queue).</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-sky-600 dark:text-sky-400">2. Scan QR to Join</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Guests scan the gallery screen/tablet QR code, enter their first name (no signup/login), and pick an avatar color.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-sky-600 dark:text-sky-400">3. Draw &amp; Vote Live</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Host controls rounds (1–9) &amp; timer (60s–180s). Players draw with finger/stylus on HTML5 Canvas, then rate 1–9 stars.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="font-bold text-sky-600 dark:text-sky-400">4. Print &amp; Take Home</div>
+              <p class="text-[var(--muted-foreground)] mt-1">Instant high-res PNG/PDF gallery export for printing on-site in Cyprus/museums or emailing to parents.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: TECHNICAL STACK, PRIVACY & COSTS -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="4. Tech & Privacy">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Engineering Feasibility &amp; Compliance</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Lightweight Stack, Zero-PII Privacy &amp; Minimal Ongoing Cost</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="text-sm font-bold">Reusing Existing Cloud 9 Concepts &amp; Assets</div>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• <strong>Drawing Engine:</strong> Standard HTML5 Canvas / Konva.js with our exact Cloud 9 brush sizes, color palette, stickers, and frames (ported directly from our existing PNG assets).</li>
+              <li>• <strong>Realtime Rooms:</strong> Next.js on Vercel + Supabase Realtime or PartyKit WebSockets (handles 2–40 players per private room effortlessly).</li>
+              <li>• <strong>Host Admin Panel:</strong> Set round count, start/pause timer, kick/hide an inappropriate doodle with 1 tap, and download all artwork as a single printable PDF booklet.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="text-sm font-bold">Privacy, COPPA/GDPR &amp; Moderation (Simple by Design)</div>
+            <ul class="space-y-1.5 text-[var(--muted-foreground)]">
+              <li>• <strong>Private-Only Sessions:</strong> No public feed, no accounts, no emails from kids (first name or nickname only). Strictly closed group invited by the host.</li>
+              <li>• <strong>24-Hour Auto-Delete:</strong> Uploaded cloud photos and drawings live in temporary Cloudflare R2 / Supabase storage and auto-purge after 24–72 hours (zero long-term child data liability).</li>
+              <li>• <strong>Host Moderation Control:</strong> One-tap "Hide Drawing" button for the facilitator during voting — instant control without waiting on third-party queues.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Dev Effort (Web MVP)</div>
+            <div class="text-xl font-extrabold mt-0.5">2–3 Weeks</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">1 developer · Next.js + Canvas + Realtime</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Ongoing Monthly Hosting</div>
+            <div class="text-xl font-extrabold mt-0.5">$10–$25 / mo</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">Vercel + Supabase/R2 (scales to 1,000+ parties)</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Variable Cost Per Party</div>
+            <div class="text-xl font-extrabold mt-0.5">&lt; $0.05</div>
+            <div class="text-[var(--muted-foreground)] mt-0.5">98%+ gross margin on every license</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: HONEST PUSHBACK — WHY B2C STRUGGLES & WHY STUDIO + B2B WIN -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="5. B2C Pushback">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Candid Commercial Assessment</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Why B2C Birthday Kits Alone Won't Scale — And Where Cloud 9 Shines</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">1. High Paid-Ad CAC</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Just like Make a Mandala, a $19–$24 home birthday kit is a one-off annual purchase. Paid social ads rarely pay back on a $20 ticket.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">2. Free Alternatives Exist</span>
+              <span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 font-semibold shrink-0">B2C Flaw</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              At home, kids compare digital drawing games against free web games (Gartic Phone, Skribbl.io). Parents need a curated <em>art &amp; outdoor story</em> to justify paying.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-red-500/30 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">3. Weather Dependency</span>
+              <span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 font-semibold shrink-0">Mitigable</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Clear blue skies on party day = no clouds to photograph! <strong>Fix:</strong> Always bundle 20 curated fallback Goode Goode cloud photos in every kit.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-emerald-500/50 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">Cyprus Gallery Exhibitions &amp; Studio Workshops</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold">Immediate Cash</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Project the QR code on the gallery wall! Families, school groups, and tourists draw on local Cyprus sky photos and walk out with a printed, framed cloud-art print (€25–€35/participant).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border-2 border-sky-500/60 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm">B2B: Museums, Schools &amp; Corporate Icebreakers</span>
+              <span class="px-2 py-0.5 rounded-full bg-sky-500 text-white font-semibold">Big Ticket ($150–$400)</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Cloud 9 has a secret superpower Make a Mandala doesn't: <strong>adults love it too!</strong> Art galleries, science museums (weather/cloud exhibits), schools, AND remote corporate teams can run 15-minute creative warm-ups via QR code with zero setup.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: INTERACTIVE REVENUE SIMULATOR -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="6. Revenue Model">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Area 4 · Revenue Model</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Interactive Revenue Simulator (Studio + B2B Core)</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-6 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-4 text-xs">
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bVolume">B2B Museum / School / Corporate Licenses / mo</label>
+                <span id="b2bVolumeVal" class="font-mono text-sky-600 dark:text-sky-400">6 orgs</span>
+              </div>
+              <input id="b2bVolume" type="range" min="0" max="40" step="1" value="6" oninput="recalcRevenue()" class="w-full accent-sky-500" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="b2bPrice">B2B Event / Workshop License Price</label>
+                <span id="b2bPriceVal" class="font-mono text-sky-600 dark:text-sky-400">$199</span>
+              </div>
+              <input id="b2bPrice" type="range" min="79" max="499" step="10" value="199" oninput="recalcRevenue()" class="w-full accent-sky-500" />
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between font-semibold">
+                <label for="cyprusEvents">Cyprus Gallery Workshops &amp; Parties / mo ($300 net)</label>
+                <span id="cyprusEventsVal" class="font-mono text-sky-600 dark:text-sky-400">4 events</span>
+              </div>
+              <input id="cyprusEvents" type="range" min="0" max="12" step="1" value="4" oninput="recalcRevenue()" class="w-full accent-sky-500" />
+            </div>
+            <div class="pt-2 border-t border-[var(--border)] space-y-3">
+              <div class="text-[11px] uppercase tracking-wider font-semibold text-[var(--muted-foreground)]">Optional Organic Add-On (Zero Ad Spend)</div>
+              <div class="space-y-1">
+                <div class="flex justify-between font-semibold">
+                  <label for="b2cVolume">Organic B2C Party Kits / mo</label>
+                  <span id="b2cVolumeVal" class="font-mono text-[var(--muted-foreground)]">5 kits</span>
+                </div>
+                <input id="b2cVolume" type="range" min="0" max="100" step="5" value="5" oninput="recalcRevenue()" class="w-full accent-sky-500" />
+              </div>
+              <div class="space-y-1">
+                <div class="flex justify-between font-semibold">
+                  <label for="b2cPrice">B2C Party Kit Price</label>
+                  <span id="b2cPriceVal" class="font-mono text-[var(--muted-foreground)]">$24</span>
+                </div>
+                <input id="b2cPrice" type="range" min="12" max="49" step="1" value="24" oninput="recalcRevenue()" class="w-full accent-sky-500" />
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-3">
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Monthly Gross Revenue</div>
+                <div id="monthlyRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums">$2,514</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Annualized Run-Rate</div>
+                <div id="annualRev" class="text-2xl font-extrabold mt-1 font-mono tabular-nums text-sky-600 dark:text-sky-400">$30,168</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">Est. Monthly Web Hosting</div>
+                <div id="monthlyCost" class="text-xl font-bold mt-1 font-mono tabular-nums">$21</div>
+              </div>
+              <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs text-[var(--muted-foreground)]">B2B + Studio Share</div>
+                <div id="b2bShare" class="text-xl font-bold mt-1 font-mono tabular-nums text-emerald-600 dark:text-emerald-400">95.2%</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2 text-xs">
+              <div class="font-semibold">Revenue Mix Breakdown</div>
+              <div class="w-full h-4 rounded-full overflow-hidden flex bg-[var(--card)] border border-[var(--border)]">
+                <div id="barB2B" class="h-full bg-amber-500 transition-all duration-300" style="width: 48%"></div>
+                <div id="barCyprus" class="h-full bg-sky-500 transition-all duration-300" style="width: 47%"></div>
+                <div id="barB2C" class="h-full bg-emerald-500 transition-all duration-300" style="width: 5%"></div>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2 text-[var(--muted-foreground)] pt-1">
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-500 mr-1"></span>B2B Orgs: <strong id="revB2B" class="text-[var(--foreground)]">$1,194</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-sky-500 mr-1"></span>Cyprus Studio: <strong id="revCyprus" class="text-[var(--foreground)]">$1,200</strong></span>
+                <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 mr-1"></span>Organic B2C: <strong id="revB2C" class="text-[var(--foreground)]">$120</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: ROADMAP -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="7. MVP Roadmap">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Execution Plan</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">3-Phase Lean Rollout (Validate in Cyprus First)</h2>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3 font-semibold">Phase</th>
+                <th class="py-2.5 px-3 font-semibold">Deliverables</th>
+                <th class="py-2.5 px-3 font-semibold">Dev Effort</th>
+                <th class="py-2.5 pl-3 font-semibold">Ongoing Cost</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-emerald-600 dark:text-emerald-400">Phase 0<br/><span class="font-normal text-[var(--muted-foreground)]">Cyprus Gallery Dry Run</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Printable cloud-spotting cards + awards. Test the physical walk &amp; cloud drawing flow in Cyprus using a simple tablet drawing app (Procreate/Freeform) to validate demand &amp; pricing before building the web app.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">0 Days (Design)</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">$0 / mo</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap text-sky-600 dark:text-sky-400">Phase 1<br/><span class="font-normal text-[var(--muted-foreground)]">Standalone QR Web MVP</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Private browser app: host uploads cloud photos → QR code join (no login) → HTML5 Canvas drawing + 1–9 star voting + podium → 1-click printable PDF gallery + 24h auto-purge.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">2–3 Weeks</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">$10–$25 / mo</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-bold whitespace-nowrap">Phase 2<br/><span class="font-normal text-[var(--muted-foreground)]">B2B + Organic B2C</span></td>
+                <td class="py-3 px-3 text-[var(--muted-foreground)]">Shopify automated session code generator for museums, galleries, schools, corporate team events, and organic B2C birthday kits.</td>
+                <td class="py-3 px-3 font-mono font-semibold whitespace-nowrap">1 Week</td>
+                <td class="py-3 pl-3 font-mono whitespace-nowrap">Same ($10–$25)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: PHYSICAL MERCH UPSELL (CHINA DIRECT SOURCING) -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden shadow-sm" data-title="8. Merch (China)">
+        <div class="p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Physical Upsell · Direct China Sourcing Advantage</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Fluffy Cloud 9 Plush &amp; PVC Backpack Charms</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">75–85% Retail Margin</span>
+          </div>
+
+          <img src="./cloud9_merch_1798518671139.jpg" alt="Cloud 9 plush cloud and PVC star/paintbrush backpack charms" class="w-full h-auto max-h-[480px] object-contain bg-[var(--background)] rounded-xl border border-[var(--border)]" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">Fuzzy Cloud Plush Charms</div>
+              <div class="font-mono text-sky-600 dark:text-sky-400 font-semibold">~$2.00–$3.20 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Smiling white cumulus &amp; golden-hour sunset plush bag charms. MOQ 300–500 pcs; retails for <strong>$12–$18</strong> in Cyprus gallery &amp; museum gift shops.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">3D PVC Star &amp; Brush Charms</div>
+              <div class="font-mono text-sky-600 dark:text-sky-400 font-semibold">~$0.65–$1.30 / unit</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Low MOQ (100–300 pcs). Great as workshop prizes for 1st/2nd/3rd place winners or bundled in 8-pack party favor kits.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-bold text-sm">On-Site Art Print Upsell</div>
+              <div class="font-mono text-emerald-600 dark:text-emerald-400 font-semibold">Instant Gallery Souvenir</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">
+                Pair a plush cloud charm + the kid's printed cloud doodle from the workshop as a framed €15–€20 keepsake bundle in Cyprus.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-amber-500/35 text-xs">
+            <div class="font-bold text-amber-600 dark:text-amber-400">Direct China Sourcing + Safety Guardrail</div>
+            <p class="text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              Eddie's presence in China allows direct factory sampling and single-carton delivery straight to Cyprus or B2B museum shops. Start with <strong>1–2 hero cloud SKUs</strong> to keep EU <strong>CE/EN71</strong> &amp; US <strong>CPSIA</strong> lab-testing costs lean (~$400–$700/SKU).
+            </p>
+          </div>
+
+          <!-- Optional 20-Product Merch Catalog -->
+          <details open class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 text-xs">
+            <summary class="font-bold text-sm cursor-pointer select-none flex items-center justify-between">
+              <span>Optional Expansion Catalog: 20 China-Sourced Merch Ideas (Beyond Keychains)</span>
+              <span class="text-xs font-normal text-sky-600 dark:text-sky-400">Click to toggle ▾</span>
+            </summary>
+            <div class="mt-3 space-y-3">
+              <img src="./cloud9_merch_collection_1798521407373.jpg" alt="Cloud 9 full sky and cloud merchandise collection flat-lay" class="w-full h-auto max-h-[480px] object-contain bg-[var(--card)] rounded-xl border border-[var(--border)]" />
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="renderMerchCatalog('all')" class="merch-filter px-2.5 py-1 rounded-lg border border-sky-500 bg-sky-500 text-white font-semibold cursor-pointer">All (20)</button>
+                <button onclick="renderMerchCatalog('wear')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Wearables &amp; Hair (5)</button>
+                <button onclick="renderMerchCatalog('stationery')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Notebooks &amp; Art (6)</button>
+                <button onclick="renderMerchCatalog('outdoor')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Outdoor &amp; Sky (5)</button>
+                <button onclick="renderMerchCatalog('keepsake')" class="merch-filter px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] cursor-pointer">Gallery &amp; Keepsakes (4)</button>
+              </div>
+              <div id="merchCatalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: FINAL DECISION -->
+      <section class="slide bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm" data-title="9. Decision">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Executive Summary</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold mt-0.5">Recommended Decision &amp; Immediate Next Steps</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-sky-500 text-white font-bold flex items-center justify-center">1</div>
+            <div class="font-bold text-sm pt-1">Choose Standalone Web Over Roblox</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Say <strong>no</strong> to Roblox private sessions &amp; shared party accounts. A QR-code browser app solves age gates, moderation delays, and unlocks non-Roblox audiences.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-sky-500 text-white font-bold flex items-center justify-center">2</div>
+            <div class="font-bold text-sm pt-1">Lead With Cyprus &amp; B2B Venues</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Target galleries, museums, schools, and creative corporate workshops ($150–$400/event) rather than burning ad spend on $24 B2C birthday kits.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="w-7 h-7 rounded-lg bg-sky-500 text-white font-bold flex items-center justify-center">3</div>
+            <div class="font-bold text-sm pt-1">Dry-Run First, Then 2-Week Build</div>
+            <p class="text-[var(--muted-foreground)] leading-relaxed">
+              Run 2 live Cyprus gallery sessions first. Once validated, invest 2–3 weeks in the standalone QR web MVP (~$10–$25/mo to run) and add 1–2 China-sourced plush cloud charms.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let currentSlide = 0;
+    let showAll = false;
+
+    const platformData = {
+      WEB: {
+        badge: 'RECOMMENDED · ZERO ROBLOX FRICTION',
+        badgeClass: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400',
+        title: 'Standalone Private Browser App (QR Code Join)',
+        summary: 'A clean, lightweight web version of Cloud 9 hosted on goodegoode.com. Host uploads cloud photos, projects a QR code, and guests draw & vote immediately on any phone, iPad, or Chromebook.',
+        pros: [
+          'Instant cloud photo uploads — zero Roblox moderation wait (0 sec vs. 15 min – 24 hrs).',
+          'Zero Roblox age restrictions or IsContentSharingAllowed hidden-drawing bugs.',
+          'Works for EVERY audience: kids, parents, museum visitors, and adult corporate teams.',
+          '1-click high-res printable PDF export of all drawings directly for the host.'
+        ],
+        cons: [
+          'Requires 2–3 weeks of focused web development (Next.js + HTML5 Canvas + Realtime WebSockets) rather than reusing Roblox Luau.'
+        ]
+      },
+      RBX: {
+        badge: 'NOT RECOMMENDED · BLOCKED BY POLICY & UX',
+        badgeClass: 'bg-red-500/15 text-red-600 dark:text-red-400',
+        title: 'Private Roblox Session With Custom Cloud Uploads',
+        summary: 'Uploading party cloud photos to Roblox via Open Cloud API and inviting party guests into a private Roblox server.',
+        pros: [
+          'Reuses existing Roblox UI and avatars.'
+        ],
+        cons: [
+          'Roblox image moderation takes 15 min – 24 hours per photo — breaks live cloud spotting.',
+          'Under-13/16 and UK/EU/AU accounts trigger IsContentSharingAllowed = false, blocking kids from voting/podium.',
+          'Shared/recycled Roblox party accounts violate Roblox ToS and trigger 2FA/CAPTCHA lockouts.',
+          'Excludes galleries, schools, and adult workshops that cannot or will not install Roblox.'
+        ]
+      }
+    };
+
+    function selectPlatform(key) {
+      const d = platformData[key];
+      const btnW = document.getElementById('btnWeb');
+      const btnR = document.getElementById('btnRbx');
+      if (key === 'WEB') {
+        btnW.className = 'px-3 py-1.5 rounded-lg font-semibold bg-sky-500 text-white cursor-pointer transition';
+        btnR.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      } else {
+        btnR.className = 'px-3 py-1.5 rounded-lg font-semibold bg-sky-500 text-white cursor-pointer transition';
+        btnW.className = 'px-3 py-1.5 rounded-lg font-semibold text-[var(--muted-foreground)] cursor-pointer transition';
+      }
+      document.getElementById('platformDetail').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-sm font-bold">${d.title}</div>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${d.badgeClass}">${d.badge}</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${d.summary}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-1">
+          <div class="space-y-1">
+            <div class="font-semibold text-emerald-600 dark:text-emerald-400">Strengths</div>
+            ${d.pros.map(p => `<div class="text-[var(--foreground)]">✓ ${p}</div>`).join('')}
+          </div>
+          <div class="space-y-1">
+            <div class="font-semibold text-amber-600 dark:text-amber-400">Trade-offs / Blockers</div>
+            ${d.cons.map(c => `<div class="text-[var(--muted-foreground)]">• ${c}</div>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTabs() {
+      const container = document.getElementById('slideTabs');
+      container.innerHTML = '';
+      slides.forEach((s, idx) => {
+        const btn = document.createElement('button');
+        const active = !showAll && idx === currentSlide;
+        btn.className = `px-2.5 py-1.5 rounded-lg whitespace-nowrap font-medium transition cursor-pointer border ${
+          active ? 'bg-sky-500 text-white border-sky-500' : 'bg-[var(--card)] text-[var(--muted-foreground)] border-[var(--border)] hover:text-[var(--foreground)]'
+        }`;
+        btn.textContent = s.dataset.title;
+        btn.onclick = () => { if (showAll) toggleViewMode(); goToSlide(idx); };
+        container.appendChild(btn);
+      });
+    }
+
+    function updateDeck() {
+      slides.forEach((s, idx) => {
+        if (showAll) { s.style.display = 'block'; s.classList.remove('slide-fade'); }
+        else {
+          s.style.display = idx === currentSlide ? 'block' : 'none';
+          if (idx === currentSlide) { s.classList.remove('slide-fade'); void s.offsetWidth; s.classList.add('slide-fade'); }
+        }
+      });
+      document.getElementById('slideCounter').textContent = `${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('progressBar').style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
+      document.getElementById('deckControls').style.display = showAll ? 'none' : 'flex';
+      document.getElementById('toggleViewBtn').textContent = showAll ? 'Slide Deck Mode' : 'View All Slides';
+      renderTabs();
+    }
+
+    function goToSlide(idx) { currentSlide = Math.max(0, Math.min(slides.length - 1, idx)); updateDeck(); }
+    function nextSlide() { goToSlide((currentSlide + 1) % slides.length); }
+    function prevSlide() { goToSlide((currentSlide - 1 + slides.length) % slides.length); }
+    function toggleViewMode() { showAll = !showAll; updateDeck(); }
+
+    function recalcRevenue() {
+      const b2bVol = Number(document.getElementById('b2bVolume').value);
+      const b2bPrice = Number(document.getElementById('b2bPrice').value);
+      const cyprusVol = Number(document.getElementById('cyprusEvents').value);
+      const b2cVol = Number(document.getElementById('b2cVolume').value);
+      const b2cPrice = Number(document.getElementById('b2cPrice').value);
+
+      const revB2B = b2bVol * b2bPrice;
+      const revCyprus = cyprusVol * 300;
+      const revB2C = b2cVol * b2cPrice;
+      const totalMonthly = revB2B + revCyprus + revB2C;
+      const totalAnnual = totalMonthly * 12;
+      const monthlyCost = (totalMonthly > 0 ? 20 : 0) + Math.round((b2bVol + cyprusVol + b2cVol) * 0.05);
+      const share = totalMonthly > 0 ? (((revB2B + revCyprus) / totalMonthly) * 100) : 0;
+
+      document.getElementById('b2bVolumeVal').textContent = `${b2bVol} orgs`;
+      document.getElementById('b2bPriceVal').textContent = `$${b2bPrice}`;
+      document.getElementById('cyprusEventsVal').textContent = `${cyprusVol} events`;
+      document.getElementById('b2cVolumeVal').textContent = `${b2cVol} kits`;
+      document.getElementById('b2cPriceVal').textContent = `$${b2cPrice}`;
+
+      document.getElementById('monthlyRev').textContent = `$${totalMonthly.toLocaleString()}`;
+      document.getElementById('annualRev').textContent = `$${totalAnnual.toLocaleString()}`;
+      document.getElementById('monthlyCost').textContent = `$${monthlyCost.toLocaleString()}`;
+      document.getElementById('b2bShare').textContent = `${share.toFixed(1)}%`;
+
+      document.getElementById('revB2B').textContent = `$${revB2B.toLocaleString()}`;
+      document.getElementById('revCyprus').textContent = `$${revCyprus.toLocaleString()}`;
+      document.getElementById('revB2C').textContent = `$${revB2C.toLocaleString()}`;
+
+      const safe = totalMonthly || 1;
+      document.getElementById('barB2B').style.width = `${(revB2B / safe) * 100}%`;
+      document.getElementById('barCyprus').style.width = `${(revCyprus / safe) * 100}%`;
+      document.getElementById('barB2C').style.width = `${(revB2C / safe) * 100}%`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (showAll) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    const MERCH_CATALOG = [
+      { cat: 'wear', name: '1. Acrylic / Plush Cloud Hair Clips (Pair)', cost: '$0.35–$0.80', retail: '$7–$10', note: 'Fluffy white cloud, rainbow & golden-star hair pins for kids & tweens.' },
+      { cat: 'wear', name: '2. 3D Soft-PVC Shoe Charms (5-Pack)', cost: '$0.25–$0.55/pc', retail: '$12–$15', note: 'Crocs/Jibbitz-style smiling clouds, stars, rainbows & paintbrushes.' },
+      { cat: 'wear', name: '3. Hard Enamel Lapel & Bag Pins', cost: '$0.70–$1.40', retail: '$10–$12', note: '"Perfect Cloud 9" & golden sunset cloud pins — gallery shop bestseller.' },
+      { cat: 'wear', name: '4. Embroidered Iron-On / Velcro Patches', cost: '$0.35–$0.80', retail: '$5–$7', note: 'Fluffy chenille or embroidered cloud badges for jackets & backpacks.' },
+      { cat: 'wear', name: '5. Woven / Silicone Wristbands', cost: '$0.20–$0.50', retail: '$4–$6', note: '"Head in the Clouds" / "Cloud Spotter" workshop wristbands.' },
+      { cat: 'stationery', name: '6. Spiral Cloud-Doodle Sketchbooks', cost: '$1.20–$2.50', retail: '$12–$16', note: 'Pre-printed faint sky-cloud pages kids can doodle creatures over offline!' },
+      { cat: 'stationery', name: '7. Waterproof Vinyl Sticker Packs (15 pcs)', cost: '$0.30–$0.70', retail: '$6–$9', note: 'Cloud characters, stars & doodle icons for laptops & water bottles.' },
+      { cat: 'stationery', name: '8. Sky & Rainbow Washi Tape Set (3 Rolls)', cost: '$0.40–$0.80/roll', retail: '$9–$12', note: 'Pastel sky, sunset & starry night tape for journaling & art.' },
+      { cat: 'stationery', name: '9. Zippered Canvas Pencil Cases', cost: '$1.40–$2.80', retail: '$14–$18', note: 'Dreamy sky-blue cloud print; popular with school & art workshops.' },
+      { cat: 'stationery', name: '10. Branded Marker / Colored Pencil Tin', cost: '$1.80–$3.20', retail: '$15–$20', note: 'Cloud 9 branded art tin for offline cloud-doodle sessions.' },
+      { cat: 'stationery', name: '11. Cloud & Doodle Rubber Stamp Kit', cost: '$1.50–$3.00', retail: '$15–$19', note: 'Stamp cloud shapes on paper, then draw silly faces & animals over them.' },
+      { cat: 'outdoor', name: '12. Printed Canvas Gallery Tote Bag', cost: '$1.20–$2.40', retail: '$15–$22', note: 'Perfect carry bag for Cyprus gallery workshops & museum visitors.' },
+      { cat: 'outdoor', name: '13. Embroidered Sky-Blue Bucket Hat', cost: '$2.20–$3.80', retail: '$18–$24', note: 'Embroidered mini cloud on front — great for outdoor cloud spotting.' },
+      { cat: 'outdoor', name: '14. Insulated Sky-Print Water Bottle', cost: '$3.00–$5.00', retail: '$18–$25', note: 'High-margin gift shop SKU for families & school groups.' },
+      { cat: 'outdoor', name: '15. Woven Lanyards & Gallery Pass Holders', cost: '$0.40–$0.90', retail: '$6–$9', note: 'Great for museum events, school field trips & exhibition passes.' },
+      { cat: 'outdoor', name: '16. Pocket "Cloud Spotter" Viewfinder Card', cost: '$0.40–$0.90', retail: '$6–$9', note: 'Die-cut acrylic/cardboard sky frame with cloud-type identification guide.' },
+      { cat: 'keepsake', name: '17. Printed "Draw on Clouds" Activity Book', cost: '$1.00–$2.20', retail: '$12–$16', note: '32 pages of real sky photos ready to draw on with markers.' },
+      { cat: 'keepsake', name: '18. Non-Toxic Cloud & Star Temporary Tattoos', cost: '$0.15–$0.40', retail: '$5–$7', note: 'Low-cost hit for birthday parties & gallery family days.' },
+      { cat: 'keepsake', name: '19. 3D Soft-PVC Cloud Fridge Magnets', cost: '$0.40–$0.90', retail: '$6–$8', note: 'Holds the kid’s printed Cloud 9 art masterpiece right on the fridge!' },
+      { cat: 'keepsake', name: '20. Acrylic Cloud Bookmarks / Mini Puzzles', cost: '$0.60–$2.50', retail: '$8–$16', note: 'Translucent sky bookmarks or 60-piece cloud-art mini jigsaw puzzles.' }
+    ];
+
+    function renderMerchCatalog(filter) {
+      const grid = document.getElementById('merchCatalogGrid');
+      if (!grid) return;
+      const items = filter === 'all' ? MERCH_CATALOG : MERCH_CATALOG.filter(i => i.cat === filter);
+      grid.innerHTML = items.map(i => `
+        <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)] flex flex-col justify-between gap-1">
+          <div class="flex items-start justify-between gap-2">
+            <span class="font-bold text-[var(--foreground)]">${i.name}</span>
+            <span class="font-mono text-[11px] text-emerald-600 dark:text-emerald-400 shrink-0">${i.cost} → ${i.retail}</span>
+          </div>
+          <p class="text-[var(--muted-foreground)] leading-snug">${i.note}</p>
+        </div>
+      `).join('');
+      document.querySelectorAll('.merch-filter').forEach((btn, idx) => {
+        const keys = ['all', 'wear', 'stationery', 'outdoor', 'keepsake'];
+        const active = keys[idx] === filter;
+        btn.className = `merch-filter px-2.5 py-1 rounded-lg border cursor-pointer ${
+          active ? 'border-sky-500 bg-sky-500 text-white font-semibold' : 'border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)]'
+        }`;
+      });
+    }
+
+    selectPlatform('WEB');
+    recalcRevenue();
+    renderMerchCatalog('all');
+    updateDeck();
+  </script>
+</body>
+</html>
